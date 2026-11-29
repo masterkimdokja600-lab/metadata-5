@@ -3158,6 +3158,117 @@
     "added_ts": 1795843263
   },
   {
+    "id": "game-3483510",
+    "appid": 3483510,
+    "name": "The Adventures of Elliot: The Millennium Tales",
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "installdir": "The Adventures of Elliot_The Millennium Tales",
+    "launch_exes": [
+      "Elliot.exe"
+    ],
+    "launch_exe": "Elliot.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "24232671",
+    "has_metadata": true,
+    "depot_base": 3483511,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3483510/c45a0dcc4361206e34be411af44de7cf0cd2cd5b/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3483510/3c96b19255b69aa9b2e131dda3e19d622b0d6562/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "24232671",
+        "branch": "public",
+        "label": "Public - Build 24232671 (07/16/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3483511"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "24103039",
+        "branch": "public Version 1.1.0 Release Notice",
+        "label": "public Version 1.1.0 Release Notice - Build 24103039 (07/08/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3483511"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": "22415024",
+        "branch": "public The Adventures of Elliot: The Millennium Tales launches today!",
+        "label": "public The Adventures of Elliot: The Millennium Tales launches today! - Build 22415024 (03/19/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3483511"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1795927074
+  },
+  {
     "id": "game-3595230",
     "appid": 3595230,
     "name": "Call of Duty®: Modern Warfare® II",

@@ -1,7 +1,7 @@
 {
-  "updated_at": 1795886796,
-  "total_games": 19,
-  "total_dlcs": 340,
+  "updated_at": 1795927078,
+  "total_games": 20,
+  "total_dlcs": 342,
   "games": {
     "1004640": [
       "3589750",
@@ -257,6 +257,10 @@
     ],
     "3180070": [
       "4521370"
+    ],
+    "3483510": [
+      "4031020",
+      "4031030"
     ],
     "3595230": [
       "3602840",
@@ -3043,6 +3047,24 @@
       "metadata_file": "2183900/DLCs/3871410.json",
       "metadata_status": "appinfo"
     },
+    "4031020": {
+      "appid": "4031020",
+      "name": "The Adventures of Elliot: The Millennium Tales Digital Deluxe Upgrade",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4031020/54e8c03450d4d7326f8be1f562e8fd456d3171ff/header.jpg",
+      "parent": "3483510",
+      "store_visible": false,
+      "metadata_file": "3483510/DLCs/4031020.json",
+      "metadata_status": "appinfo"
+    },
+    "4031030": {
+      "appid": "4031030",
+      "name": "Elliot’s Departure Pack",
+      "image": "",
+      "parent": "3483510",
+      "store_visible": false,
+      "metadata_file": "3483510/DLCs/4031030.json",
+      "metadata_status": "appinfo"
+    },
     "4131660": {
       "appid": "4131660",
       "name": "Jurassic World Evolution 3: Wetlands",
@@ -3234,6 +3256,14 @@
       "missing_files": []
     },
     "1004640": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 2,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "3483510": {
       "discovered": 2,
       "stored": 2,
       "full_appinfo": 2,

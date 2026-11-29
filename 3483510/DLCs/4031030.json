@@ -1,0 +1,37 @@
+{
+  "_change_number": 36790854,
+  "_missing_token": false,
+  "_sha": "1cae38f0f8675d1da467548a710029783d89fa12",
+  "_size": 1455,
+  "appid": "4031030",
+  "common": {
+    "clienticon": "13ce131f1177b1a0d35b793466644e23869a57e9",
+    "gameid": "4031030",
+    "icon": "13ce131f1177b1a0d35b793466644e23869a57e9",
+    "name": "Elliot’s Departure Pack",
+    "name_localized": {
+      "brazilian": "The Adventures of Elliot: The Millennium Tales Pacote Elliot's Departure",
+      "english": "The Adventures of Elliot: The Millennium Tales Elliot’s Departure Pack",
+      "french": "The Adventures of Elliot: The Millennium Tales Lot de voyage d'Elliot",
+      "german": "The Adventures of Elliot: The Millennium Tales  Elliots-Aufbruch-Pack",
+      "italian": "The Adventures of Elliot: The Millennium Tales  Set Provviste da Viaggio di Elliot",
+      "japanese": "冒険家エリオットの千年物語 エリオット旅立ちパック",
+      "koreana": "모험가 엘리엇의 천 년 이야기 엘리엇 여정 패키지",
+      "russian": "The Adventures of Elliot: The Millennium Tales набор Elliot’s Departure",
+      "schinese": "《冒险家艾略特的千年奇谭》艾略特啟程旅行包",
+      "spanish": "The Adventures of Elliot: The Millennium Tales Paquete de inicio de Elliot",
+      "tchinese": "《冒險家艾略特的千年奇譚》艾略特啟程旅行包"
+    },
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "3483510",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "3483510",
+    "mustownapptopurchase": "3483510"
+  }
+}
