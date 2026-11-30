@@ -2433,6 +2433,30 @@
             "is_default": true
           }
         ]
+      },
+      {
+        "id": "25732212",
+        "branch": "public",
+        "label": "Public - Build 25732212 (10/02/2026)",
+        "is_ready": true,
+        "is_recommended": false,
+        "manifest_depots": [
+          "228983",
+          "228985",
+          "228989",
+          "275851",
+          "275852"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
       }
     ],
     "languages": [
