@@ -1,0 +1,22 @@
+{
+  "appid": "868421",
+  "parent": "517630",
+  "name": "",
+  "parent_depots": {
+    "868421": {
+      "dlcappid": "868421",
+      "manifests": {
+        "public": {
+          "download": "12427808",
+          "gid": "1773650349974408961",
+          "size": "12345352"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "517630/517630.json"
+  }
+}

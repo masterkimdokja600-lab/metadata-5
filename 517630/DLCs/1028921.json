@@ -1,0 +1,15 @@
+{
+  "appid": "1028921",
+  "parent": "517630",
+  "name": "",
+  "parent_depots": {
+    "1028921": {
+      "dlcappid": "1028921"
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "517630/517630.json"
+  }
+}

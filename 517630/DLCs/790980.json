@@ -1,0 +1,25 @@
+{
+  "appid": "790980",
+  "parent": "517630",
+  "name": "",
+  "parent_depots": {
+    "790980": {
+      "config": {
+        "oslist": "windows"
+      },
+      "dlcappid": "790980",
+      "manifests": {
+        "public": {
+          "download": "1529078624",
+          "gid": "2803924596980050299",
+          "size": "2002757355"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "517630/517630.json"
+  }
+}

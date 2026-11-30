@@ -1,0 +1,25 @@
+{
+  "appid": "940080",
+  "parent": "517630",
+  "name": "Just Cause™ 4: Japanese Audio Pack",
+  "parent_depots": {
+    "940080": {
+      "config": {
+        "oslist": "windows"
+      },
+      "dlcappid": "940080",
+      "manifests": {
+        "public": {
+          "download": "612377680",
+          "gid": "563579878315776633",
+          "size": "641139195"
+        }
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "parent_appinfo",
+    "full_appinfo": false,
+    "source": "517630/517630.json"
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796011385,
-  "total_games": 21,
-  "total_dlcs": 343,
+  "updated_at": 1796015422,
+  "total_games": 22,
+  "total_dlcs": 365,
   "games": {
     "1004640": [
       "3589750",
@@ -277,6 +277,30 @@
       "4899530",
       "4899550",
       "4908330"
+    ],
+    "517630": [
+      "868420",
+      "868421",
+      "868422",
+      "868423",
+      "868424",
+      "868428",
+      "868429",
+      "940080",
+      "971760",
+      "972350",
+      "972351",
+      "1028920",
+      "1087120",
+      "1087121",
+      "1087122",
+      "1087123",
+      "1087130",
+      "1087131",
+      "1028921",
+      "1028922",
+      "1087132",
+      "790980"
     ],
     "601050": [
       "797720",
@@ -1159,6 +1183,15 @@
       "store_visible": false,
       "metadata_file": "239140/DLCs/748341.json"
     },
+    "790980": {
+      "appid": "790980",
+      "name": "AppID 790980",
+      "image": "",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/790980.json",
+      "metadata_status": "parent_appinfo"
+    },
     "792460": {
       "appid": "792460",
       "name": "AppID 792460",
@@ -1978,6 +2011,69 @@
       "metadata_file": "750920/DLCs/849311.json",
       "metadata_status": "appinfo"
     },
+    "868420": {
+      "appid": "868420",
+      "name": "Just Cause™ 4: Deathstalker Scorpion Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/868420/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/868420.json",
+      "metadata_status": "appinfo"
+    },
+    "868421": {
+      "appid": "868421",
+      "name": "AppID 868421",
+      "image": "",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/868421.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "868422": {
+      "appid": "868422",
+      "name": "Just Cause™ 4: Digital Deluxe Content",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/868422/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/868422.json",
+      "metadata_status": "appinfo"
+    },
+    "868423": {
+      "appid": "868423",
+      "name": "Just Cause™ 4: Golden Gear Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/868423/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/868423.json",
+      "metadata_status": "appinfo"
+    },
+    "868424": {
+      "appid": "868424",
+      "name": "Just Cause™ 4: Expansion Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/868424/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/868424.json",
+      "metadata_status": "appinfo"
+    },
+    "868428": {
+      "appid": "868428",
+      "name": "Just Cause™ 4: Neon Racer Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/868428/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/868428.json",
+      "metadata_status": "appinfo"
+    },
+    "868429": {
+      "appid": "868429",
+      "name": "Just Cause™ 4: Renegade Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/868429/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/868429.json",
+      "metadata_status": "appinfo"
+    },
     "890030": {
       "appid": "890030",
       "name": "Shadow of the Tomb Raider - Black Shadow Band Resource Pack",
@@ -2023,6 +2119,15 @@
       "metadata_file": "750920/DLCs/930440.json",
       "metadata_status": "appinfo"
     },
+    "940080": {
+      "appid": "940080",
+      "name": "Just Cause™ 4: Japanese Audio Pack",
+      "image": "",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/940080.json",
+      "metadata_status": "parent_appinfo"
+    },
     "943200": {
       "appid": "943200",
       "name": "Shadow of the Tomb Raider - The Path Home",
@@ -2032,6 +2137,33 @@
       "metadata_file": "750920/DLCs/943200.json",
       "metadata_status": "appinfo"
     },
+    "971760": {
+      "appid": "971760",
+      "name": "Just Cause™ 4: Dare Devils of Destruction",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971760/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/971760.json",
+      "metadata_status": "appinfo"
+    },
+    "972350": {
+      "appid": "972350",
+      "name": "Just Cause™ 4: Danger Rising",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972350/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/972350.json",
+      "metadata_status": "appinfo"
+    },
+    "972351": {
+      "appid": "972351",
+      "name": "Just Cause™ 4: Los Demonios",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/972351/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/972351.json",
+      "metadata_status": "appinfo"
+    },
     "1001060": {
       "appid": "1001060",
       "name": "Attack on Titan 2: Final Battle Upgrade Pack",
@@ -2039,6 +2171,33 @@
       "parent": "601050",
       "store_visible": false,
       "metadata_file": "601050/DLCs/1001060.json"
+    },
+    "1028920": {
+      "appid": "1028920",
+      "name": "Just Cause™ 4: The Dragon",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1028920/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1028920.json",
+      "metadata_status": "appinfo"
+    },
+    "1028921": {
+      "appid": "1028921",
+      "name": "AppID 1028921",
+      "image": "",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1028921.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1028922": {
+      "appid": "1028922",
+      "name": "AppID 1028922",
+      "image": "",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1028922.json",
+      "metadata_status": "parent_appinfo"
     },
     "1034630": {
       "appid": "1034630",
@@ -2088,6 +2247,69 @@
       "parent": "601050",
       "store_visible": false,
       "metadata_file": "601050/DLCs/1063923.json"
+    },
+    "1087120": {
+      "appid": "1087120",
+      "name": "Just Cause™ 4: Toy Vehicle Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1087120/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1087120.json",
+      "metadata_status": "appinfo"
+    },
+    "1087121": {
+      "appid": "1087121",
+      "name": "Just Cause™ 4: Soaring Speed Vehicle Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1087121/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1087121.json",
+      "metadata_status": "appinfo"
+    },
+    "1087122": {
+      "appid": "1087122",
+      "name": "Just Cause™ 4: Adversary Vehicle Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1087122/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1087122.json",
+      "metadata_status": "appinfo"
+    },
+    "1087123": {
+      "appid": "1087123",
+      "name": "Just Cause™ 4: Sea Dogs Vehicle Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1087123/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1087123.json",
+      "metadata_status": "appinfo"
+    },
+    "1087130": {
+      "appid": "1087130",
+      "name": "Just Cause™ 4: Brawler Mech",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1087130/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1087130.json",
+      "metadata_status": "appinfo"
+    },
+    "1087131": {
+      "appid": "1087131",
+      "name": "Just Cause™ 4 : Shark & Bark Vehicle Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1087131/header.jpg",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1087131.json",
+      "metadata_status": "appinfo"
+    },
+    "1087132": {
+      "appid": "1087132",
+      "name": "AppID 1087132",
+      "image": "",
+      "parent": "517630",
+      "store_visible": false,
+      "metadata_file": "517630/DLCs/1087132.json",
+      "metadata_status": "parent_appinfo"
     },
     "1109290": {
       "appid": "1109290",
@@ -3289,6 +3511,14 @@
       "full_appinfo": 0,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "517630": {
+      "discovered": 22,
+      "stored": 22,
+      "full_appinfo": 16,
+      "steam_store": 0,
+      "parent_appinfo": 6,
       "missing_files": []
     }
   }
