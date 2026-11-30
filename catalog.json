@@ -2388,6 +2388,77 @@
     "added_ts": 1794973636
   },
   {
+    "id": "game-275850",
+    "appid": 275850,
+    "name": "No Man's Sky",
+    "developer": "Hello Games",
+    "publisher": "Hello Games",
+    "installdir": "No Man's Sky",
+    "launch_exes": [
+      "Binaries\\NMS.exe",
+      "NMS.exe",
+      "No Man's Sky.app"
+    ],
+    "launch_exe": "Binaries\\NMS.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26924890",
+    "has_metadata": true,
+    "depot_base": 275851,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/275850/2012c0098b08cdff7665a6a808e218b1ab1c6399/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26924890",
+        "branch": "public",
+        "label": "Public - Build 26924890 (11/25/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228983",
+          "228985",
+          "228989",
+          "275851",
+          "275852"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796011373
+  },
+  {
     "id": "game-2920220",
     "appid": 2920220,
     "name": "Terrible Lizards",

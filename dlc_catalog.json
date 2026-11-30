@@ -1,7 +1,7 @@
 {
-  "updated_at": 1795927078,
-  "total_games": 20,
-  "total_dlcs": 342,
+  "updated_at": 1796011385,
+  "total_games": 21,
+  "total_dlcs": 343,
   "games": {
     "1004640": [
       "3589750",
@@ -236,6 +236,9 @@
     "2584270": [
       "4711720",
       "4711730"
+    ],
+    "275850": [
+      "513130"
     ],
     "2951630": [
       "2975490"
@@ -1082,6 +1085,15 @@
       "parent": "218620",
       "store_visible": false,
       "metadata_file": "218620/DLCs/487210.json"
+    },
+    "513130": {
+      "appid": "513130",
+      "name": "AppID 513130",
+      "image": "",
+      "parent": "275850",
+      "store_visible": false,
+      "metadata_file": "275850/DLCs/513130.json",
+      "metadata_status": "parent_appinfo"
     },
     "518760": {
       "appid": "518760",
@@ -3269,6 +3281,14 @@
       "full_appinfo": 2,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "275850": {
+      "discovered": 1,
+      "stored": 1,
+      "full_appinfo": 0,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }
