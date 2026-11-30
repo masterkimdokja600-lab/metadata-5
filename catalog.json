@@ -4654,5 +4654,100 @@
     ],
     "json_rev": 1,
     "added_ts": 1795326114
+  },
+  {
+    "id": "game-834530",
+    "appid": 834530,
+    "name": "Yakuza Kiwami (Legacy)",
+    "developer": "Ryu Ga Gotoku Studio",
+    "publisher": "SEGA",
+    "installdir": "Yakuza Kiwami",
+    "launch_exes": [
+      "media\\YakuzaKiwami.exe",
+      "YakuzaKiwami.exe"
+    ],
+    "launch_exe": "media\\YakuzaKiwami.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "4746562",
+    "has_metadata": true,
+    "depot_base": 834531,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/834530/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/834530/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "4746562",
+        "branch": "public",
+        "label": "Public - Build 4746562 (03/05/2020)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228984",
+          "228986",
+          "228987",
+          "228990",
+          "834531",
+          "834532",
+          "834533",
+          "834534",
+          "834535"
+        ],
+        "languages": [
+          {
+            "id": 834532,
+            "key": "lang:english",
+            "lang": "english",
+            "label": "English (Default)",
+            "source": "depot",
+            "is_default": true
+          },
+          {
+            "id": 834533,
+            "key": "lang:japanese",
+            "lang": "japanese",
+            "label": "日本語 (Japanese) (龍が如く 極 [Legacy])",
+            "source": "depot"
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 834532,
+        "key": "lang:english",
+        "lang": "english",
+        "label": "English (Default)",
+        "source": "depot",
+        "is_default": true
+      },
+      {
+        "id": 834533,
+        "key": "lang:japanese",
+        "lang": "japanese",
+        "label": "日本語 (Japanese) (龍が如く 極 [Legacy])",
+        "source": "depot"
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 834532,
+        "key": "lang:english",
+        "lang": "english",
+        "label": "English (Default)",
+        "source": "depot",
+        "is_default": true
+      },
+      {
+        "id": 834533,
+        "key": "lang:japanese",
+        "lang": "japanese",
+        "label": "日本語 (Japanese) (龍が如く 極 [Legacy])",
+        "source": "depot"
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796033151
   }
 ]
