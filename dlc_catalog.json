@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796015422,
-  "total_games": 22,
-  "total_dlcs": 365,
+  "updated_at": 1796090716,
+  "total_games": 23,
+  "total_dlcs": 366,
   "games": {
     "1004640": [
       "3589750",
@@ -168,6 +168,9 @@
       "548420",
       "548421",
       "2076560"
+    ],
+    "2272360": [
+      "4759250"
     ],
     "239140": [
       "302100",
@@ -3357,6 +3360,15 @@
       "store_visible": false,
       "metadata_file": "2584270/DLCs/4711730.json"
     },
+    "4759250": {
+      "appid": "4759250",
+      "name": "Warhammer 40,000: Dawn of War IV - Year 1 Expansion",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4759250/8bbcba82e18fe48d8957c8b258261b86e3f3cb13/header.jpg",
+      "parent": "2272360",
+      "store_visible": false,
+      "metadata_file": "2272360/DLCs/4759250.json",
+      "metadata_status": "appinfo"
+    },
     "4899500": {
       "appid": "4899500",
       "name": "NASCAR 26 - September Pack",
@@ -3519,6 +3531,14 @@
       "full_appinfo": 16,
       "steam_store": 0,
       "parent_appinfo": 6,
+      "missing_files": []
+    },
+    "2272360": {
+      "discovered": 1,
+      "stored": 1,
+      "full_appinfo": 1,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
