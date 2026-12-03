@@ -2,6 +2,24 @@
   "_lastChecked": 1796090468,
   "_history": [
     {
+      "buildId": "27088309",
+      "branch": "public Warhammer 40,000: Dawn of War IV – Day 1 Patch",
+      "timeUpdated": 1796217120,
+      "firstSeen": 1796311359,
+      "manifests": {
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "2272361": {
+          "gid": "6472412934723139074",
+          "size": 105042550071,
+          "download": 60733053744
+        }
+      }
+    },
+    {
       "buildId": "26978849",
       "branch": "public FIRST RELEASE",
       "timeUpdated": 1795799375,
