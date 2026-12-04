@@ -3353,7 +3353,7 @@
     ],
     "launch_exe": "Elliot.exe",
     "launch_exe_after_fix": "",
-    "build_id": "24232671",
+    "build_id": "24233709",
     "has_metadata": true,
     "depot_base": 3483511,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3483510/c45a0dcc4361206e34be411af44de7cf0cd2cd5b/library_capsule.jpg",
@@ -3363,11 +3363,33 @@
     ],
     "versions": [
       {
+        "id": "24233709",
+        "branch": "public",
+        "label": "Public - Build 24233709 (07/16/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "3483511"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
         "id": "24232671",
         "branch": "public",
         "label": "Public - Build 24232671 (07/16/2026)",
         "is_ready": true,
-        "is_recommended": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "228990",
