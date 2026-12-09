@@ -2037,7 +2037,7 @@
     ],
     "launch_exe": "DawnOfWar4/DawnOfWar4.exe",
     "launch_exe_after_fix": "",
-    "build_id": "27144697",
+    "build_id": "27209568",
     "has_metadata": true,
     "depot_base": 2272361,
     "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2272360/c7dfb77d135e6da1b8a392af39b4272c59b1162a/library_capsule.jpg",
@@ -2047,11 +2047,32 @@
     ],
     "versions": [
       {
+        "id": "27209568",
+        "branch": "public",
+        "label": "Public - Build 27209568 (12/08/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "2272361"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      },
+      {
         "id": "27144697",
         "branch": "public Warhammer 40,000: Dawn of War IV – Hotfix Update 1.0.5 ",
         "label": "public Warhammer 40,000: Dawn of War IV – Hotfix Update 1.0.5  - Build 27144697 (12/04/2026)",
         "is_ready": true,
-        "is_recommended": true,
+        "is_recommended": false,
         "manifest_depots": [
           "228989",
           "2272361"

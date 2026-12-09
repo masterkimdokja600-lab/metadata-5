@@ -2,6 +2,24 @@
   "_lastChecked": 1796090468,
   "_history": [
     {
+      "buildId": "27209568",
+      "branch": "public",
+      "timeUpdated": 1796664202,
+      "firstSeen": 1796815381,
+      "manifests": {
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "2272361": {
+          "gid": "501829325318714741",
+          "size": 105042556396,
+          "download": 60733063504
+        }
+      }
+    },
+    {
       "buildId": "27144697",
       "branch": "public Warhammer 40,000: Dawn of War IV – Hotfix Update 1.0.5 ",
       "timeUpdated": 1796391006,
