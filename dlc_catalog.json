@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796090716,
+  "updated_at": 1796838012,
   "total_games": 23,
   "total_dlcs": 366,
   "games": {
@@ -2390,26 +2390,29 @@
     "1254580": {
       "appid": "1254580",
       "name": "AppID 1254580",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1254580/header.jpg",
+      "image": "",
       "parent": "1238810",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "1238810/DLCs/1254580.json",
+      "metadata_status": "parent_appinfo"
     },
     "1254581": {
       "appid": "1254581",
       "name": "AppID 1254581",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1254581/header.jpg",
+      "image": "",
       "parent": "1238810",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "1238810/DLCs/1254581.json",
+      "metadata_status": "parent_appinfo"
     },
     "1254582": {
       "appid": "1254582",
       "name": "AppID 1254582",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1254582/header.jpg",
+      "image": "",
       "parent": "1238810",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "1238810/DLCs/1254582.json",
+      "metadata_status": "parent_appinfo"
     },
     "1264170": {
       "appid": "1264170",
@@ -2417,7 +2420,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1264170/header.jpg",
       "parent": "1238810",
       "store_visible": false,
-      "metadata_file": "1238810/DLCs/1264170.json"
+      "metadata_file": "1238810/DLCs/1264170.json",
+      "metadata_status": "appinfo"
     },
     "1264171": {
       "appid": "1264171",
@@ -2425,15 +2429,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1264171/header.jpg",
       "parent": "1238810",
       "store_visible": false,
-      "metadata_file": "1238810/DLCs/1264171.json"
+      "metadata_file": "1238810/DLCs/1264171.json",
+      "metadata_status": "appinfo"
     },
     "1264172": {
       "appid": "1264172",
       "name": "AppID 1264172",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1264172/header.jpg",
+      "image": "",
       "parent": "1238810",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "1238810/DLCs/1264172.json",
+      "metadata_status": "parent_appinfo"
     },
     "1272090": {
       "appid": "1272090",
@@ -2606,10 +2612,11 @@
     "1438690": {
       "appid": "1438690",
       "name": "Battlefield V Definitive Edition - The Pacific - Key",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1438690/header.jpg",
+      "image": "",
       "parent": "1238810",
       "store_visible": false,
-      "metadata_file": "1238810/DLCs/1438690.json"
+      "metadata_file": "1238810/DLCs/1438690.json",
+      "metadata_status": "appinfo"
     },
     "1454750": {
       "appid": "1454750",
@@ -3539,6 +3546,14 @@
       "full_appinfo": 1,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1238810": {
+      "discovered": 7,
+      "stored": 7,
+      "full_appinfo": 3,
+      "steam_store": 0,
+      "parent_appinfo": 4,
       "missing_files": []
     }
   }
