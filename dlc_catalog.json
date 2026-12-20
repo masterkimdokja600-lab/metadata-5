@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796838012,
-  "total_games": 23,
-  "total_dlcs": 366,
+  "updated_at": 1797782360,
+  "total_games": 24,
+  "total_dlcs": 371,
   "games": {
     "1004640": [
       "3589750",
@@ -235,6 +235,13 @@
       "2971380",
       "3454290",
       "3607960"
+    ],
+    "2487300": [
+      "4227140",
+      "4227150",
+      "4227160",
+      "4227170",
+      "4911490"
     ],
     "2584270": [
       "4711720",
@@ -3325,6 +3332,42 @@
       "store_visible": false,
       "metadata_file": "2958130/DLCs/4131670.json"
     },
+    "4227140": {
+      "appid": "4227140",
+      "name": "Docked - Premium Terminal Tractor Pack",
+      "image": "",
+      "parent": "2487300",
+      "store_visible": false,
+      "metadata_file": "2487300/DLCs/4227140.json",
+      "metadata_status": "appinfo"
+    },
+    "4227150": {
+      "appid": "4227150",
+      "name": "Docked - New Horizons Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4227150/839b514db20d6f66c626466dac04bc3cb6d17b4c/header.jpg",
+      "parent": "2487300",
+      "store_visible": false,
+      "metadata_file": "2487300/DLCs/4227150.json",
+      "metadata_status": "appinfo"
+    },
+    "4227160": {
+      "appid": "4227160",
+      "name": "Docked - Premium Reach Stacker DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4227160/9fe8af6cb0b6b98ae5dbad4d050459d8a378b73e/header.jpg",
+      "parent": "2487300",
+      "store_visible": false,
+      "metadata_file": "2487300/DLCs/4227160.json",
+      "metadata_status": "appinfo"
+    },
+    "4227170": {
+      "appid": "4227170",
+      "name": "Docked - Deep Waters",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4227170/33a3aa39f650305ed9f72671cd22e18908fe5a0a/header.jpg",
+      "parent": "2487300",
+      "store_visible": false,
+      "metadata_file": "2487300/DLCs/4227170.json",
+      "metadata_status": "appinfo"
+    },
     "4247850": {
       "appid": "4247850",
       "name": "Warhammer 40,000: Space Marine 2 - Chapter Voice Pack 1",
@@ -3419,6 +3462,15 @@
       "parent": "4883590",
       "store_visible": false,
       "metadata_file": "4883590/DLCs/4908330.json",
+      "metadata_status": "appinfo"
+    },
+    "4911490": {
+      "appid": "4911490",
+      "name": "Docked - Contraband",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4911490/fc8864ed899a009995d5aec1fab4658c5b003dec/header.jpg",
+      "parent": "2487300",
+      "store_visible": false,
+      "metadata_file": "2487300/DLCs/4911490.json",
       "metadata_status": "appinfo"
     },
     "4997640": {
@@ -3554,6 +3606,14 @@
       "full_appinfo": 3,
       "steam_store": 0,
       "parent_appinfo": 4,
+      "missing_files": []
+    },
+    "2487300": {
+      "discovered": 5,
+      "stored": 5,
+      "full_appinfo": 5,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
