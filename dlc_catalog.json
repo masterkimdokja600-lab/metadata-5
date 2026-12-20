@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797782360,
-  "total_games": 24,
-  "total_dlcs": 371,
+  "updated_at": 1797785064,
+  "total_games": 25,
+  "total_dlcs": 372,
   "games": {
     "1004640": [
       "3589750",
@@ -311,6 +311,9 @@
       "1028922",
       "1087132",
       "790980"
+    ],
+    "5545430": [
+      "5860890"
     ],
     "601050": [
       "797720",
@@ -3525,6 +3528,15 @@
       "parent": "2958130",
       "store_visible": false,
       "metadata_file": "2958130/DLCs/5125950.json"
+    },
+    "5860890": {
+      "appid": "5860890",
+      "name": "Borderfall - Supporter Pack",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/d388c0d6a1000c889a31ad5a66de42e300a6e57c/header.jpg?t=1797454969",
+      "parent": "5545430",
+      "store_visible": true,
+      "metadata_file": "5545430/DLCs/5860890.json",
+      "metadata_status": "steam_store"
     }
   },
   "coverage": {
@@ -3613,6 +3625,14 @@
       "stored": 5,
       "full_appinfo": 5,
       "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "5545430": {
+      "discovered": 1,
+      "stored": 1,
+      "full_appinfo": 0,
+      "steam_store": 1,
       "parent_appinfo": 0,
       "missing_files": []
     }

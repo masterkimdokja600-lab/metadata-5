@@ -1,0 +1,173 @@
+{
+  "appid": "5860890",
+  "parent": "5545430",
+  "name": "Borderfall - Supporter Pack",
+  "store": {
+    "type": "dlc",
+    "name": "Borderfall - Supporter Pack",
+    "steam_appid": 5860890,
+    "required_age": 0,
+    "is_free": false,
+    "detailed_description": "<h2 class=\"bb_tag\" >Support the development of Borderfall</h2><p class=\"bb_paragraph\" >I make Borderfall on my own as a solo developer. If you enjoy conquering the world map and want to help the game grow, this pack is for you. Every purchase goes straight into new updates, maps and features.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >What you get</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" > Wallpapers of the world map from every scenario in the game, from ancient empires to the modern day</p></li><li><p class=\"bb_paragraph\" > Sizes for Full HD, QHD and 4K screens</p></li><li><p class=\"bb_paragraph\" > My sincere thanks</p></li></ul><p class=\"bb_paragraph\" >The wallpapers are installed with the game in the Supporter folder of the game directory.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Please note</h2><p class=\"bb_paragraph\" >This pack is purely a way to support the game. It does not change gameplay and gives no advantage in multiplayer.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Thank you for your support &lt;3</p><p class=\"bb_paragraph\" >CrabDev, Cowboy Crab Games</p>",
+    "about_the_game": "<h2 class=\"bb_tag\" >Support the development of Borderfall</h2><p class=\"bb_paragraph\" >I make Borderfall on my own as a solo developer. If you enjoy conquering the world map and want to help the game grow, this pack is for you. Every purchase goes straight into new updates, maps and features.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >What you get</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" > Wallpapers of the world map from every scenario in the game, from ancient empires to the modern day</p></li><li><p class=\"bb_paragraph\" > Sizes for Full HD, QHD and 4K screens</p></li><li><p class=\"bb_paragraph\" > My sincere thanks</p></li></ul><p class=\"bb_paragraph\" >The wallpapers are installed with the game in the Supporter folder of the game directory.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Please note</h2><p class=\"bb_paragraph\" >This pack is purely a way to support the game. It does not change gameplay and gives no advantage in multiplayer.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Thank you for your support &lt;3</p><p class=\"bb_paragraph\" >CrabDev, Cowboy Crab Games</p>",
+    "short_description": "Enjoying Borderfall? The Supporter Pack is a simple way to say thanks and help me keep building the game as a solo developer. It includes high resolution wallpapers of the world map from every scenario in the game. It adds nothing to gameplay",
+    "fullgame": {
+      "appid": "5545430",
+      "name": "Borderfall"
+    },
+    "supported_languages": "English<strong>*</strong>, Polish<strong>*</strong><br><strong>*</strong>languages with full audio support",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/d388c0d6a1000c889a31ad5a66de42e300a6e57c/header.jpg?t=1797454969",
+    "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/4ed4e4a977911e99b777d3651e1863a01ed4c8c1/capsule_231x87.jpg?t=1797454969",
+    "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/4ed4e4a977911e99b777d3651e1863a01ed4c8c1/capsule_184x69.jpg?t=1797454969",
+    "website": null,
+    "pc_requirements": [],
+    "mac_requirements": [],
+    "linux_requirements": [],
+    "developers": [
+      "Dev Kacper"
+    ],
+    "price_overview": {
+      "currency": "USD",
+      "initial": 399,
+      "final": 399,
+      "discount_percent": 0,
+      "initial_formatted": "",
+      "final_formatted": "$3.99"
+    },
+    "packages": [
+      2014327
+    ],
+    "package_groups": [
+      {
+        "name": "default",
+        "title": "Buy Borderfall - Supporter Pack",
+        "description": "",
+        "selection_text": "Select a purchase option",
+        "save_text": "",
+        "display_type": 0,
+        "is_recurring_subscription": "false",
+        "subs": [
+          {
+            "packageid": 2014327,
+            "percent_savings_text": " ",
+            "percent_savings": 0,
+            "option_text": "Borderfall - Supporter Pack - $3.99",
+            "option_description": "",
+            "can_get_free_license": "0",
+            "is_free_license": false,
+            "price_in_cents_with_discount": 399
+          }
+        ]
+      }
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    },
+    "categories": [
+      {
+        "id": 2,
+        "description": "Single-player"
+      },
+      {
+        "id": 1,
+        "description": "Multi-player"
+      },
+      {
+        "id": 49,
+        "description": "PvP"
+      },
+      {
+        "id": 36,
+        "description": "Online PvP"
+      },
+      {
+        "id": 21,
+        "description": "Downloadable Content"
+      },
+      {
+        "id": 17,
+        "description": "Includes level editor"
+      },
+      {
+        "id": 62,
+        "description": "Family Sharing"
+      }
+    ],
+    "genres": [
+      {
+        "id": "28",
+        "description": "Simulation"
+      },
+      {
+        "id": "2",
+        "description": "Strategy"
+      }
+    ],
+    "screenshots": [
+      {
+        "id": 0,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/e252cad9feba88051f6b2ff4aa271f5de97690e6/ss_e252cad9feba88051f6b2ff4aa271f5de97690e6.600x338.jpg?t=1797454969",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/e252cad9feba88051f6b2ff4aa271f5de97690e6/ss_e252cad9feba88051f6b2ff4aa271f5de97690e6.1920x1080.jpg?t=1797454969"
+      },
+      {
+        "id": 1,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/f09d64d8ee9c254ff829446e3b2dbffd0f131c33/ss_f09d64d8ee9c254ff829446e3b2dbffd0f131c33.600x338.jpg?t=1797454969",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/f09d64d8ee9c254ff829446e3b2dbffd0f131c33/ss_f09d64d8ee9c254ff829446e3b2dbffd0f131c33.1920x1080.jpg?t=1797454969"
+      },
+      {
+        "id": 2,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/51785c24f83e7feec70afbea1ef172208da1cdb0/ss_51785c24f83e7feec70afbea1ef172208da1cdb0.600x338.jpg?t=1797454969",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/51785c24f83e7feec70afbea1ef172208da1cdb0/ss_51785c24f83e7feec70afbea1ef172208da1cdb0.1920x1080.jpg?t=1797454969"
+      },
+      {
+        "id": 3,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/4674bef5fd1be6940dd9fdbcab887aa7b575ef18/ss_4674bef5fd1be6940dd9fdbcab887aa7b575ef18.600x338.jpg?t=1797454969",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/4674bef5fd1be6940dd9fdbcab887aa7b575ef18/ss_4674bef5fd1be6940dd9fdbcab887aa7b575ef18.1920x1080.jpg?t=1797454969"
+      },
+      {
+        "id": 4,
+        "path_thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/1cc80fcfa7b3d9d258eae5a8261fa6813c74d258/ss_1cc80fcfa7b3d9d258eae5a8261fa6813c74d258.600x338.jpg?t=1797454969",
+        "path_full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860890/1cc80fcfa7b3d9d258eae5a8261fa6813c74d258/ss_1cc80fcfa7b3d9d258eae5a8261fa6813c74d258.1920x1080.jpg?t=1797454969"
+      }
+    ],
+    "release_date": {
+      "coming_soon": false,
+      "date": "Dec 16, 2026"
+    },
+    "support_info": {
+      "url": "",
+      "email": "devkacpergrabowiec@gmail.com"
+    },
+    "background": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5860890?t=1797454969",
+    "background_raw": "https://store.akamai.steamstatic.com/images/storepagebackground/app/5860890?t=1797454969",
+    "content_descriptors": {
+      "ids": [],
+      "notes": null
+    },
+    "ratings": {
+      "dejus": {
+        "rating_generated": "1",
+        "rating": "6",
+        "required_age": "6",
+        "banned": "0",
+        "use_age_gate": "0",
+        "descriptors": "Violência fantasiosa"
+      },
+      "steam_germany": {
+        "rating_generated": "1",
+        "rating": "12",
+        "required_age": "12",
+        "banned": "0",
+        "use_age_gate": "0",
+        "descriptors": "Fantasy-Gewalt"
+      }
+    }
+  },
+  "_metadata": {
+    "kind": "steam_store",
+    "full_appinfo": false,
+    "source": "https://store.steampowered.com/api/appdetails?appids=5860890&cc=us&l=english"
+  }
+}
