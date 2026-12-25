@@ -3648,6 +3648,71 @@
     "added_ts": 1795843263
   },
   {
+    "id": "game-3461920",
+    "appid": 3461920,
+    "name": "The Boba Teashop",
+    "developer": "Mike Ten",
+    "publisher": "Mike Ten",
+    "installdir": "TheBobaTeashop",
+    "launch_exes": [
+      "The Boba Teashop.exe"
+    ],
+    "launch_exe": "The Boba Teashop.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "18479504",
+    "has_metadata": true,
+    "depot_base": 3461921,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3461920/762bfcfbcda59958c9fb7ba810cbcf56ac47c889/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3461920/b0a9c7219fc8dcd7e7cb90d594efd8579ad4293d/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "18479504",
+        "branch": "public",
+        "label": "Public - Build 18479504 (05/16/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "3461921"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798202823
+  },
+  {
     "id": "game-3483510",
     "appid": 3483510,
     "name": "The Adventures of Elliot: The Millennium Tales",
@@ -4369,71 +4434,6 @@
     ],
     "json_rev": 1,
     "added_ts": 1795753928
-  },
-  {
-    "id": "game-5149130",
-    "appid": 5149130,
-    "name": "Whispers from Below",
-    "developer": "Furnarius Games",
-    "publisher": "Furnarius Games",
-    "installdir": "Whispers from below",
-    "launch_exes": [
-      "Whispers From Below.exe"
-    ],
-    "launch_exe": "Whispers From Below.exe",
-    "launch_exe_after_fix": "",
-    "build_id": "27588857",
-    "has_metadata": true,
-    "depot_base": 5149131,
-    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/5149130/1fecf9db5fbf850821e98164afd480a96f9b5406/library_capsule.jpg",
-    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/5149130/fac86a591fb013f1671ce4c535b2646dee3ba0eb/library_header.jpg",
-    "platforms": [
-      "Windows (64-bit)"
-    ],
-    "versions": [
-      {
-        "id": "27588857",
-        "branch": "public",
-        "label": "Public - Build 27588857 (12/22/2026)",
-        "is_ready": true,
-        "is_recommended": true,
-        "manifest_depots": [
-          "5149131"
-        ],
-        "languages": [
-          {
-            "id": 0,
-            "key": "lang:default",
-            "lang": "default",
-            "label": "Default",
-            "source": "base",
-            "is_default": true
-          }
-        ]
-      }
-    ],
-    "languages": [
-      {
-        "id": 0,
-        "key": "lang:default",
-        "lang": "default",
-        "label": "Default",
-        "source": "base",
-        "is_default": true
-      }
-    ],
-    "all_languages": [
-      {
-        "id": 0,
-        "key": "lang:default",
-        "lang": "default",
-        "label": "Default",
-        "source": "base",
-        "is_default": true
-      }
-    ],
-    "json_rev": 1,
-    "added_ts": 1797955684
   },
   {
     "id": "game-517630",
