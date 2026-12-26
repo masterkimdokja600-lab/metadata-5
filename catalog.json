@@ -4436,6 +4436,75 @@
     "added_ts": 1795753928
   },
   {
+    "id": "game-5039610",
+    "appid": 5039610,
+    "name": "Paper Bride 8 Tree of Myriadborn",
+    "developer": "HeartBeat Plus",
+    "publisher": "HeartBeat Plus",
+    "installdir": "paperbride8",
+    "launch_exes": [
+      "qzs.exe"
+    ],
+    "launch_exe": "qzs.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26725732",
+    "has_metadata": true,
+    "depot_base": 5039611,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/5039610/204db9fb17c1a8d10eb7378b772f6154345a3b37/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/5039610/89b84678b4c7cc24fc267db7a5617eaf3c5c721c/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)",
+      "Windows (32-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26725732",
+        "branch": "public",
+        "label": "Public - Build 26725732 (11/30/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "5039611",
+          "5039612",
+          "5572430",
+          "5587451"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798266405
+  },
+  {
     "id": "game-517630",
     "appid": 517630,
     "name": "Just Cause 4",

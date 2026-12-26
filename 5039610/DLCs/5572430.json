@@ -1,0 +1,135 @@
+{
+  "_change_number": 42657052,
+  "_missing_token": false,
+  "_sha": "a81b6f25bb62d4048e83cad6411b8ddeac8881e1",
+  "_size": 3794,
+  "appid": "5572430",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "HeartBeat Plus",
+        "type": "developer"
+      },
+      "1": {
+        "name": "HeartBeat Plus",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_68": "1",
+      "category_76": "1",
+      "category_79": "1"
+    },
+    "controllertagwizard": "1",
+    "gameid": "5572430",
+    "genres": {
+      "0": "25",
+      "1": "4",
+      "2": "23",
+      "3": "37"
+    },
+    "header_image": {
+      "english": "3a690c684f57c6c7945cf094d9a14bc94712d5fd/header.jpg",
+      "japanese": "fc439533ae763a7918d0a3511505f39f4bfe31a1/header_japanese.jpg",
+      "koreana": "ceb4b1b3939a146e43ad6a8281414ec68970ad16/header_koreana.jpg",
+      "schinese": "b782559edce032779598edb639a43a6bd5511afb/header_schinese.jpg",
+      "tchinese": "409488fb5f5273c2cb63d4c6919bc4f0bd47e1a3/header_tchinese.jpg",
+      "thai": "f37159fe7299f7b42abf450aff2ac0680542eda6/header_thai.jpg",
+      "vietnamese": "41b3e94c1215f2ebf75baacdbae474154b9d7f39/header_vietnamese.jpg"
+    },
+    "name": "纸嫁衣8千子树-原画与设定集",
+    "name_localized": {
+      "english": "Paper Bride 8 Tree of Myriadborn - Original Artwork & Concept Art",
+      "japanese": "紙装束8千子樹-原画と設定集",
+      "koreana": "종이 혼례복 8 천자수-원화와 설정집",
+      "schinese": "纸嫁衣8千子树-原画与设定集",
+      "tchinese": "紙嫁衣8千子樹-原畫與設定集",
+      "thai": " วิวาห์ใบสั่งตาย 8 ต้นพันบุตร  - ภาพวาดงดงามดั่งต้นฉบับและคอลเลกชันเนื้อเรื่อง",
+      "vietnamese": "Áo Cưới Giấy 8: Cây Nghìn Con  - Hình ảnh và thiết định gốc"
+    },
+    "osarch": "",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "5039610",
+    "primary_genre": "25",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "83bb60407e86ae3c29b8fc9ed796b26f89f4de31/capsule_231x87.jpg",
+      "japanese": "07eef1a65d1420184d9efcc390613f0c46bd75d1/capsule_231x87_japanese.jpg",
+      "koreana": "acf95c5f74bdb1389540874be499e3a95f9e0a00/capsule_231x87_koreana.jpg",
+      "schinese": "ad7538a57d401f3705c4b7188a66438373a735de/capsule_231x87_schinese.jpg",
+      "tchinese": "fd2596d815db61c10e78750704488210d45d5afe/capsule_231x87_tchinese.jpg",
+      "thai": "a03863165dedc30533f64cc1b3f7c9f93f4514df/capsule_231x87_thai.jpg",
+      "vietnamese": "2b226e5253b3f6bb0ddbe9485991bfb8e60ba727/capsule_231x87_vietnamese.jpg"
+    },
+    "store_asset_mtime": "1794454514",
+    "store_screenshot": "f597a964d4341e88f8601ec6914775f19609f832/ss_f597a964d4341e88f8601ec6914775f19609f832.jpg",
+    "store_tags": {
+      "0": "597",
+      "1": "21",
+      "10": "3834",
+      "11": "3871",
+      "12": "31275",
+      "13": "4252",
+      "14": "1721",
+      "15": "1667",
+      "16": "113",
+      "17": "5716",
+      "18": "5608",
+      "19": "4064",
+      "2": "122",
+      "3": "11014",
+      "4": "24003",
+      "5": "492",
+      "6": "3799",
+      "7": "1664",
+      "8": "5379",
+      "9": "5537"
+    },
+    "supported_languages": {
+      "english": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "thai": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "vietnamese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "HeartBeat Plus",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "5039610",
+    "isfreeapp": "1",
+    "mustownapptopurchase": "5039610",
+    "publisher": "HeartBeat Plus"
+  }
+}
