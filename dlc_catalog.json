@@ -1,7 +1,7 @@
 {
-  "updated_at": 1797785064,
-  "total_games": 25,
-  "total_dlcs": 372,
+  "updated_at": 1798266411,
+  "total_games": 26,
+  "total_dlcs": 373,
   "games": {
     "1004640": [
       "3589750",
@@ -287,6 +287,9 @@
       "4899530",
       "4899550",
       "4908330"
+    ],
+    "5039610": [
+      "5572430"
     ],
     "517630": [
       "868420",
@@ -3529,6 +3532,15 @@
       "store_visible": false,
       "metadata_file": "2958130/DLCs/5125950.json"
     },
+    "5572430": {
+      "appid": "5572430",
+      "name": "纸嫁衣8千子树-原画与设定集",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5572430/3a690c684f57c6c7945cf094d9a14bc94712d5fd/header.jpg",
+      "parent": "5039610",
+      "store_visible": false,
+      "metadata_file": "5039610/DLCs/5572430.json",
+      "metadata_status": "appinfo"
+    },
     "5860890": {
       "appid": "5860890",
       "name": "Borderfall - Supporter Pack",
@@ -3633,6 +3645,14 @@
       "stored": 1,
       "full_appinfo": 0,
       "steam_store": 1,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "5039610": {
+      "discovered": 1,
+      "stored": 1,
+      "full_appinfo": 1,
+      "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
     }
