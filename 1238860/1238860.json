@@ -1,0 +1,2104 @@
+{
+  "_lastChecked": 1798354959,
+  "_history": [
+    {
+      "buildId": "27214722",
+      "branch": "public",
+      "timeUpdated": 1796678784,
+      "firstSeen": 1798355050,
+      "manifests": {
+        "228984": {
+          "gid": "2547553897526095397",
+          "size": 13742505,
+          "download": 13436144
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "1238861": {
+          "gid": "1034240673585739110",
+          "size": 33849070057,
+          "download": 24382521136
+        },
+        "1238862": {
+          "gid": "4986777055152284354",
+          "size": 951777641,
+          "download": 783087968
+        },
+        "1238863": {
+          "gid": "3899180846756835398",
+          "size": 1428192886,
+          "download": 1148045360
+        },
+        "1238864": {
+          "gid": "7334759034843558301",
+          "size": 1444731666,
+          "download": 1167706080
+        },
+        "1238865": {
+          "gid": "2637605818261065499",
+          "size": 1477671178,
+          "download": 1195810080
+        },
+        "1238866": {
+          "gid": "7890979210075054480",
+          "size": 1477299601,
+          "download": 1199450640
+        },
+        "1238867": {
+          "gid": "6547293265745873794",
+          "size": 813518815,
+          "download": 652156720
+        },
+        "1238868": {
+          "gid": "1723543976435244754",
+          "size": 883385909,
+          "download": 710367104
+        },
+        "1238869": {
+          "gid": "1620427209348698166",
+          "size": 1462916200,
+          "download": 1181839008
+        },
+        "1238872": {
+          "gid": "8642970221477804623",
+          "size": 1444466707,
+          "download": 1167862576
+        },
+        "1238873": {
+          "gid": "910930527643838367",
+          "size": 952091734,
+          "download": 783374256
+        },
+        "1238874": {
+          "gid": "3032142476092868983",
+          "size": 952245778,
+          "download": 783317776
+        },
+        "1238875": {
+          "gid": "4997783715058183961",
+          "size": 952003502,
+          "download": 783298816
+        },
+        "1272641": {
+          "gid": "2870391146105912331",
+          "size": 4765055194,
+          "download": 2704548416
+        },
+        "1272642": {
+          "gid": "4799997946610759113",
+          "size": 5729606895,
+          "download": 3541400848
+        },
+        "1272643": {
+          "gid": "2007847468385633827",
+          "size": 7625197127,
+          "download": 5002006896
+        },
+        "1272644": {
+          "gid": "8322727022651352092",
+          "size": 5330658503,
+          "download": 3084394128
+        },
+        "1272645": {
+          "gid": "1887065100443037285",
+          "size": 7759523749,
+          "download": 5056131920
+        },
+        "1272650": {
+          "gid": "8189153946608321125",
+          "size": 3052085878,
+          "download": 2181874384
+        },
+        "1272654": {
+          "gid": "1045052835655380351",
+          "size": 1015660175,
+          "download": 547182176
+        },
+        "1272657": {
+          "gid": "2560882888371150786",
+          "size": 3115292055,
+          "download": 2326607360
+        },
+        "1272658": {
+          "gid": "1434996877352769812",
+          "size": 207,
+          "download": 192
+        },
+        "1272659": {
+          "gid": "2324364489166023688",
+          "size": 207,
+          "download": 192
+        },
+        "1276900": {
+          "gid": "4181986429116835240",
+          "size": 203,
+          "download": 192
+        },
+        "1276901": {
+          "gid": "5855347449393767816",
+          "size": 203,
+          "download": 192
+        },
+        "1276902": {
+          "gid": "4678972542143157307",
+          "size": 203,
+          "download": 192
+        },
+        "1276903": {
+          "gid": "8317377548782098384",
+          "size": 203,
+          "download": 192
+        },
+        "1276904": {
+          "gid": "3862666479438746925",
+          "size": 203,
+          "download": 192
+        },
+        "1276905": {
+          "gid": "3926429291228864986",
+          "size": 203,
+          "download": 192
+        },
+        "1276906": {
+          "gid": "6510313343463014476",
+          "size": 203,
+          "download": 192
+        },
+        "1276907": {
+          "gid": "2142544489333167210",
+          "size": 203,
+          "download": 192
+        },
+        "1276908": {
+          "gid": "5654197825691402474",
+          "size": 203,
+          "download": 192
+        },
+        "1276909": {
+          "gid": "5987606866657841046",
+          "size": 203,
+          "download": 192
+        },
+        "1276910": {
+          "gid": "7647728759790374952",
+          "size": 203,
+          "download": 192
+        },
+        "1276911": {
+          "gid": "8520383169458193453",
+          "size": 203,
+          "download": 192
+        },
+        "1276920": {
+          "gid": "2181763122694354087",
+          "size": 207,
+          "download": 192
+        },
+        "1276921": {
+          "gid": "4442054289872731429",
+          "size": 207,
+          "download": 192
+        },
+        "1276922": {
+          "gid": "1657497480384982347",
+          "size": 207,
+          "download": 192
+        },
+        "1276923": {
+          "gid": "317235164081304864",
+          "size": 207,
+          "download": 192
+        },
+        "1276924": {
+          "gid": "8021567397349223468",
+          "size": 207,
+          "download": 192
+        },
+        "1276925": {
+          "gid": "6371346241255933069",
+          "size": 207,
+          "download": 192
+        },
+        "1276926": {
+          "gid": "4178735096089053258",
+          "size": 207,
+          "download": 192
+        },
+        "1276927": {
+          "gid": "4428613579205707953",
+          "size": 207,
+          "download": 192
+        },
+        "1276928": {
+          "gid": "5747277430313950526",
+          "size": 207,
+          "download": 192
+        },
+        "1276929": {
+          "gid": "4547855417639820659",
+          "size": 207,
+          "download": 192
+        },
+        "1276930": {
+          "gid": "1873996807203079370",
+          "size": 207,
+          "download": 192
+        },
+        "1276931": {
+          "gid": "5331907516347077913",
+          "size": 207,
+          "download": 192
+        },
+        "1276940": {
+          "gid": "3293581160905808199",
+          "size": 207,
+          "download": 192
+        },
+        "1276941": {
+          "gid": "8778909672927447548",
+          "size": 207,
+          "download": 192
+        },
+        "1276942": {
+          "gid": "8599224911747635311",
+          "size": 207,
+          "download": 192
+        },
+        "1276943": {
+          "gid": "9141152475954728482",
+          "size": 207,
+          "download": 192
+        },
+        "1276944": {
+          "gid": "8676710764222584005",
+          "size": 207,
+          "download": 192
+        },
+        "1276945": {
+          "gid": "1962403466025819538",
+          "size": 207,
+          "download": 192
+        },
+        "1276946": {
+          "gid": "7404839377196390427",
+          "size": 207,
+          "download": 192
+        },
+        "1276947": {
+          "gid": "4988107019324951480",
+          "size": 207,
+          "download": 192
+        },
+        "1276948": {
+          "gid": "740601182547857990",
+          "size": 207,
+          "download": 192
+        },
+        "1276949": {
+          "gid": "5910526862675349379",
+          "size": 207,
+          "download": 192
+        },
+        "1276950": {
+          "gid": "58485920832411525",
+          "size": 207,
+          "download": 192
+        },
+        "1276951": {
+          "gid": "4007557153699093107",
+          "size": 207,
+          "download": 192
+        },
+        "1276960": {
+          "gid": "3373225400227618699",
+          "size": 205,
+          "download": 192
+        },
+        "1276961": {
+          "gid": "904463543900474550",
+          "size": 205,
+          "download": 192
+        },
+        "1276962": {
+          "gid": "171740206058059156",
+          "size": 205,
+          "download": 192
+        },
+        "1276963": {
+          "gid": "7880371010077244552",
+          "size": 205,
+          "download": 192
+        },
+        "1276964": {
+          "gid": "8405245584576418551",
+          "size": 205,
+          "download": 192
+        },
+        "1276965": {
+          "gid": "3141434712726604786",
+          "size": 205,
+          "download": 192
+        },
+        "1276966": {
+          "gid": "288806837185686119",
+          "size": 205,
+          "download": 192
+        },
+        "1276967": {
+          "gid": "4931504251023592997",
+          "size": 205,
+          "download": 192
+        },
+        "1276968": {
+          "gid": "2218652606665818602",
+          "size": 205,
+          "download": 192
+        },
+        "1276969": {
+          "gid": "711706575276955594",
+          "size": 205,
+          "download": 192
+        },
+        "1276970": {
+          "gid": "5800741897138928140",
+          "size": 205,
+          "download": 192
+        },
+        "1276971": {
+          "gid": "7910731398344451971",
+          "size": 205,
+          "download": 192
+        },
+        "1276980": {
+          "gid": "5157794876455757335",
+          "size": 207,
+          "download": 192
+        },
+        "1276981": {
+          "gid": "7038559158090672381",
+          "size": 207,
+          "download": 192
+        },
+        "1276982": {
+          "gid": "5467904705221065467",
+          "size": 207,
+          "download": 192
+        },
+        "1276983": {
+          "gid": "2915395497129894446",
+          "size": 207,
+          "download": 192
+        },
+        "1276984": {
+          "gid": "7314486080655998380",
+          "size": 207,
+          "download": 192
+        },
+        "1276985": {
+          "gid": "5574997351517055396",
+          "size": 207,
+          "download": 192
+        },
+        "1276986": {
+          "gid": "9184553502356435840",
+          "size": 207,
+          "download": 192
+        },
+        "1276987": {
+          "gid": "5689368205292952984",
+          "size": 207,
+          "download": 192
+        },
+        "1276988": {
+          "gid": "6880244344126767606",
+          "size": 207,
+          "download": 192
+        },
+        "1276989": {
+          "gid": "5683997674220526566",
+          "size": 207,
+          "download": 192
+        },
+        "1276990": {
+          "gid": "4840522730242727817",
+          "size": 207,
+          "download": 192
+        },
+        "1276991": {
+          "gid": "5583330323908170752",
+          "size": 207,
+          "download": 192
+        },
+        "1277000": {
+          "gid": "9008508770248271278",
+          "size": 207,
+          "download": 192
+        },
+        "1277001": {
+          "gid": "5627938216587220944",
+          "size": 207,
+          "download": 192
+        },
+        "1277002": {
+          "gid": "2845838032828787436",
+          "size": 207,
+          "download": 192
+        },
+        "1277003": {
+          "gid": "7485616906029489831",
+          "size": 207,
+          "download": 192
+        },
+        "1277004": {
+          "gid": "6438894928042359864",
+          "size": 207,
+          "download": 192
+        },
+        "1277005": {
+          "gid": "5643239877949005998",
+          "size": 207,
+          "download": 192
+        },
+        "1277006": {
+          "gid": "5821429518505440230",
+          "size": 207,
+          "download": 192
+        },
+        "1277007": {
+          "gid": "3464933931786430342",
+          "size": 207,
+          "download": 192
+        },
+        "1277008": {
+          "gid": "7323057193122362050",
+          "size": 207,
+          "download": 192
+        },
+        "1277009": {
+          "gid": "2981626549977600983",
+          "size": 207,
+          "download": 192
+        },
+        "1277020": {
+          "gid": "673014866185137298",
+          "size": 207,
+          "download": 192
+        },
+        "1277021": {
+          "gid": "8874310982080589143",
+          "size": 207,
+          "download": 192
+        },
+        "1277022": {
+          "gid": "8292679587716402855",
+          "size": 207,
+          "download": 192
+        },
+        "1277023": {
+          "gid": "4546639915991340860",
+          "size": 207,
+          "download": 192
+        },
+        "1277024": {
+          "gid": "6523170316932347708",
+          "size": 207,
+          "download": 192
+        },
+        "1277025": {
+          "gid": "9193391038746787754",
+          "size": 207,
+          "download": 192
+        },
+        "1277026": {
+          "gid": "8412430344268926156",
+          "size": 207,
+          "download": 192
+        },
+        "1277027": {
+          "gid": "738803481736316564",
+          "size": 207,
+          "download": 192
+        },
+        "1277028": {
+          "gid": "5469913080843878539",
+          "size": 207,
+          "download": 192
+        },
+        "1277029": {
+          "gid": "4757173540653704648",
+          "size": 207,
+          "download": 192
+        },
+        "1277030": {
+          "gid": "8092221007795059891",
+          "size": 207,
+          "download": 192
+        },
+        "1277031": {
+          "gid": "2100212834282816064",
+          "size": 207,
+          "download": 192
+        },
+        "1277040": {
+          "gid": "5925974092013194913",
+          "size": 207,
+          "download": 192
+        },
+        "1277041": {
+          "gid": "3080481614081291389",
+          "size": 207,
+          "download": 192
+        },
+        "1277042": {
+          "gid": "2352534588065124529",
+          "size": 207,
+          "download": 192
+        },
+        "1277043": {
+          "gid": "1024195867706260014",
+          "size": 207,
+          "download": 192
+        },
+        "1277044": {
+          "gid": "551413099187343965",
+          "size": 207,
+          "download": 192
+        },
+        "1277045": {
+          "gid": "1156373570140536123",
+          "size": 207,
+          "download": 192
+        },
+        "1277046": {
+          "gid": "6135512750757700865",
+          "size": 207,
+          "download": 192
+        },
+        "1277047": {
+          "gid": "8016969571309461966",
+          "size": 207,
+          "download": 192
+        },
+        "1277048": {
+          "gid": "365876245565934165",
+          "size": 207,
+          "download": 192
+        },
+        "1277049": {
+          "gid": "5284941833546291750",
+          "size": 207,
+          "download": 192
+        },
+        "1277050": {
+          "gid": "7006746036466336266",
+          "size": 207,
+          "download": 192
+        },
+        "1277051": {
+          "gid": "1154277164389555118",
+          "size": 207,
+          "download": 192
+        },
+        "3340991": {
+          "gid": "477702137572216299",
+          "size": 270091527,
+          "download": 269782464
+        }
+      }
+    }
+  ],
+  "_change_number": 42050663,
+  "_missing_token": false,
+  "_sha": "06086a76d51f5783a8f72bc8b95a439eb1fa43a1",
+  "_size": 11747,
+  "appid": "1238860",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "DICE",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      },
+      "2": {
+        "name": "Battlefield",
+        "type": "franchise"
+      },
+      "3": {
+        "name": "EA Play",
+        "type": "franchise"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_28": "1",
+      "category_29": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_61": "1"
+    },
+    "clienticon": "254139d131876f7514b8607527e375cb49576f3c",
+    "clienttga": "6012ea81d68607ad0dfc5610e61f17101373c1fd",
+    "community_hub_visible": "1",
+    "community_visible_stats": "1",
+    "content_descriptors": {
+      "0": "2",
+      "1": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "2",
+      "1": "5"
+    },
+    "controller_support": "full",
+    "eulas": {
+      "0": {
+        "id": "1238860_eula_0",
+        "name": "Battlefield 4™ EULA",
+        "url": "https://store.steampowered.com//eula/1238860_eula_0",
+        "version": "2"
+      }
+    },
+    "exfgls": "1",
+    "gameid": "1238860",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "icon": "fe0bd4bd2adde978ca411a4b2725c1b6d72717ef",
+    "languages": {
+      "brazilian": "1",
+      "czech": "1",
+      "english": "1",
+      "french": "1",
+      "german": "1",
+      "italian": "1",
+      "japanese": "1",
+      "koreana": "1",
+      "polish": "1",
+      "portuguese": "1",
+      "russian": "1",
+      "spanish": "1",
+      "tchinese": "1"
+    },
+    "library_assets": {
+      "library_capsule": "en",
+      "library_hero": "en",
+      "library_logo": "en",
+      "logo_position": {
+        "height_pct": "50",
+        "pinned_position": "CenterCenter",
+        "width_pct": "50"
+      }
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "library_600x900.jpg"
+        },
+        "image2x": {
+          "english": "library_600x900_2x.jpg"
+        }
+      },
+      "library_hero": {
+        "image": {
+          "english": "library_hero.jpg"
+        },
+        "image2x": {
+          "english": "library_hero_2x.jpg"
+        }
+      },
+      "library_logo": {
+        "image": {
+          "english": "logo.png"
+        },
+        "image2x": {
+          "english": "logo_2x.png"
+        },
+        "logo_position": {
+          "height_pct": "50",
+          "pinned_position": "CenterCenter",
+          "width_pct": "50"
+        }
+      }
+    },
+    "logo": "6f4f3bf49342fcf38f9e7c63b9d9148b42c53b0b",
+    "logo_small": "6f4f3bf49342fcf38f9e7c63b9d9148b42c53b0b_thumb",
+    "mastersubs_granting_app": "1289670",
+    "name": "Battlefield 4™ ",
+    "name_localized": {
+      "japanese": "バトルフィールド 4 ",
+      "schinese": "《Battlefield 4》™",
+      "tchinese": "《戰地風雲4》"
+    },
+    "original_release_date": "1383030000",
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "84",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "capsule_231x87.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "1",
+        "recommended_runtime": "proton-experimental",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "1",
+        "requires_internet_for_singleplayer": "1",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "1",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "1",
+        "supported_input": "gamepad"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_LauncherInteractionIssues"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "3": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "5": {
+          "display": "1",
+          "token": "#SteamMachine_TestResult_FirstTimeSetupRequiresActiveInternetConnection"
+        },
+        "6": {
+          "display": "1",
+          "token": "#SteamMachine_TestResult_SingleplayerGameplayRequiresActiveInternetConnection"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_LauncherInteractionIssues"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "3": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "4": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_FirstTimeSetupRequiresActiveInternetConnection"
+        },
+        "5": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_SingleplayerGameplayRequiresActiveInternetConnection"
+        },
+        "6": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      },
+      "test_timestamp": "1674000000",
+      "tested_build_id": "9888510",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_LauncherInteractionIssues"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "3": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "4": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsNotLegible"
+        },
+        "5": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        },
+        "6": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_FirstTimeSetupRequiresActiveInternetConnection"
+        },
+        "7": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_SingleplayerGameplayRequiresActiveInternetConnection"
+        },
+        "8": {
+          "display": "1",
+          "token": "#SteamDeckVerified_TestResult_ExternalControllersNotSupportedPrimaryPlayer"
+        }
+      }
+    },
+    "steam_release_date": "1591887240",
+    "store_asset_mtime": "1623953981",
+    "store_tags": {
+      "0": "3859",
+      "1": "1663",
+      "10": "5363",
+      "11": "4667",
+      "12": "128",
+      "13": "7481",
+      "14": "1742",
+      "15": "1708",
+      "16": "3843",
+      "17": "1695",
+      "18": "9",
+      "19": "1756",
+      "2": "4182",
+      "3": "1774",
+      "4": "4168",
+      "5": "1678",
+      "6": "19",
+      "7": "3839",
+      "8": "1775",
+      "9": "1685"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "czech": {
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
+      }
+    },
+    "type": "Game"
+  },
+  "config": {
+    "installdir": "Battlefield 4",
+    "launch": {
+      "0": {
+        "executable": "steam2ea://launchgame/1238860?platform=steam&theme=bf4"
+      }
+    }
+  },
+  "depots": {
+    "1238861": {
+      "manifests": {
+        "public": {
+          "download": "24382521136",
+          "gid": "1034240673585739110",
+          "size": "33849070057"
+        }
+      }
+    },
+    "1238862": {
+      "config": {
+        "language": "english"
+      },
+      "manifests": {
+        "public": {
+          "download": "783087968",
+          "gid": "4986777055152284354",
+          "size": "951777641"
+        }
+      }
+    },
+    "1238863": {
+      "config": {
+        "language": "french"
+      },
+      "manifests": {
+        "public": {
+          "download": "1148045360",
+          "gid": "3899180846756835398",
+          "size": "1428192886"
+        }
+      }
+    },
+    "1238864": {
+      "config": {
+        "language": "italian"
+      },
+      "manifests": {
+        "public": {
+          "download": "1167706080",
+          "gid": "7334759034843558301",
+          "size": "1444731666"
+        }
+      }
+    },
+    "1238865": {
+      "config": {
+        "language": "german"
+      },
+      "manifests": {
+        "public": {
+          "download": "1195810080",
+          "gid": "2637605818261065499",
+          "size": "1477671178"
+        }
+      }
+    },
+    "1238866": {
+      "config": {
+        "language": "spanish"
+      },
+      "manifests": {
+        "public": {
+          "download": "1199450640",
+          "gid": "7890979210075054480",
+          "size": "1477299601"
+        }
+      }
+    },
+    "1238867": {
+      "config": {
+        "language": "polish"
+      },
+      "manifests": {
+        "public": {
+          "download": "652156720",
+          "gid": "6547293265745873794",
+          "size": "813518815"
+        }
+      }
+    },
+    "1238868": {
+      "config": {
+        "language": "russian"
+      },
+      "manifests": {
+        "public": {
+          "download": "710367104",
+          "gid": "1723543976435244754",
+          "size": "883385909"
+        }
+      }
+    },
+    "1238869": {
+      "config": {
+        "language": "brazilian"
+      },
+      "manifests": {
+        "public": {
+          "download": "1181839008",
+          "gid": "1620427209348698166",
+          "size": "1462916200"
+        }
+      }
+    },
+    "1238872": {
+      "config": {
+        "language": "japanese"
+      },
+      "manifests": {
+        "public": {
+          "download": "1167862576",
+          "gid": "8642970221477804623",
+          "size": "1444466707"
+        }
+      }
+    },
+    "1238873": {
+      "config": {
+        "language": "czech"
+      },
+      "manifests": {
+        "public": {
+          "download": "783374256",
+          "gid": "910930527643838367",
+          "size": "952091734"
+        }
+      }
+    },
+    "1238874": {
+      "config": {
+        "language": "koreana"
+      },
+      "manifests": {
+        "public": {
+          "download": "783317776",
+          "gid": "3032142476092868983",
+          "size": "952245778"
+        }
+      }
+    },
+    "1238875": {
+      "config": {
+        "language": "tchinese"
+      },
+      "manifests": {
+        "public": {
+          "download": "783298816",
+          "gid": "4997783715058183961",
+          "size": "952003502"
+        }
+      }
+    },
+    "228984": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "13436144",
+          "gid": "2547553897526095397",
+          "size": "13742505"
+        }
+      }
+    },
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "100658080",
+          "gid": "1829726630299308803",
+          "size": "102931551"
+        }
+      }
+    },
+    "3340991": {
+      "depotfromapp": "3340990",
+      "manifests": {
+        "public": {
+          "download": "269782464",
+          "gid": "477702137572216299",
+          "size": "270091527"
+        }
+      }
+    },
+    "baselanguages": "english,german,french,italian,koreana,spanish,tchinese,russian,japanese,polish,czech,brazilian",
+    "branches": {
+      "public": {
+        "buildid": "27214722",
+        "timebuildupdated": "1796678787",
+        "timeupdated": "1796896713"
+      }
+    },
+    "hasdepotsindlc": "1",
+    "privatebranches": "1",
+    "1272641": {
+      "manifests": {
+        "public": {
+          "download": "2704548416",
+          "gid": "2870391146105912331",
+          "size": "4765055194"
+        }
+      }
+    },
+    "1272642": {
+      "manifests": {
+        "public": {
+          "download": "3541400848",
+          "gid": "4799997946610759113",
+          "size": "5729606895"
+        }
+      }
+    },
+    "1272643": {
+      "manifests": {
+        "public": {
+          "download": "5002006896",
+          "gid": "2007847468385633827",
+          "size": "7625197127"
+        }
+      }
+    },
+    "1272644": {
+      "manifests": {
+        "public": {
+          "download": "3084394128",
+          "gid": "8322727022651352092",
+          "size": "5330658503"
+        }
+      }
+    },
+    "1272645": {
+      "manifests": {
+        "public": {
+          "download": "5056131920",
+          "gid": "1887065100443037285",
+          "size": "7759523749"
+        }
+      }
+    },
+    "1272650": {
+      "manifests": {
+        "public": {
+          "download": "2181874384",
+          "gid": "8189153946608321125",
+          "size": "3052085878"
+        }
+      }
+    },
+    "1272654": {
+      "manifests": {
+        "public": {
+          "download": "547182176",
+          "gid": "1045052835655380351",
+          "size": "1015660175"
+        }
+      }
+    },
+    "1272657": {
+      "manifests": {
+        "public": {
+          "download": "2326607360",
+          "gid": "2560882888371150786",
+          "size": "3115292055"
+        }
+      }
+    },
+    "1272658": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "1434996877352769812",
+          "size": "207"
+        }
+      }
+    },
+    "1272659": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2324364489166023688",
+          "size": "207"
+        }
+      }
+    },
+    "1276900": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4181986429116835240",
+          "size": "203"
+        }
+      }
+    },
+    "1276901": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5855347449393767816",
+          "size": "203"
+        }
+      }
+    },
+    "1276902": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4678972542143157307",
+          "size": "203"
+        }
+      }
+    },
+    "1276903": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8317377548782098384",
+          "size": "203"
+        }
+      }
+    },
+    "1276904": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "3862666479438746925",
+          "size": "203"
+        }
+      }
+    },
+    "1276905": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "3926429291228864986",
+          "size": "203"
+        }
+      }
+    },
+    "1276906": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "6510313343463014476",
+          "size": "203"
+        }
+      }
+    },
+    "1276907": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2142544489333167210",
+          "size": "203"
+        }
+      }
+    },
+    "1276908": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5654197825691402474",
+          "size": "203"
+        }
+      }
+    },
+    "1276909": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5987606866657841046",
+          "size": "203"
+        }
+      }
+    },
+    "1276910": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7647728759790374952",
+          "size": "203"
+        }
+      }
+    },
+    "1276911": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8520383169458193453",
+          "size": "203"
+        }
+      }
+    },
+    "1276920": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2181763122694354087",
+          "size": "207"
+        }
+      }
+    },
+    "1276921": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4442054289872731429",
+          "size": "207"
+        }
+      }
+    },
+    "1276922": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "1657497480384982347",
+          "size": "207"
+        }
+      }
+    },
+    "1276923": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "317235164081304864",
+          "size": "207"
+        }
+      }
+    },
+    "1276924": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8021567397349223468",
+          "size": "207"
+        }
+      }
+    },
+    "1276925": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "6371346241255933069",
+          "size": "207"
+        }
+      }
+    },
+    "1276926": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4178735096089053258",
+          "size": "207"
+        }
+      }
+    },
+    "1276927": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4428613579205707953",
+          "size": "207"
+        }
+      }
+    },
+    "1276928": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5747277430313950526",
+          "size": "207"
+        }
+      }
+    },
+    "1276929": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4547855417639820659",
+          "size": "207"
+        }
+      }
+    },
+    "1276930": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "1873996807203079370",
+          "size": "207"
+        }
+      }
+    },
+    "1276931": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5331907516347077913",
+          "size": "207"
+        }
+      }
+    },
+    "1276940": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "3293581160905808199",
+          "size": "207"
+        }
+      }
+    },
+    "1276941": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8778909672927447548",
+          "size": "207"
+        }
+      }
+    },
+    "1276942": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8599224911747635311",
+          "size": "207"
+        }
+      }
+    },
+    "1276943": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "9141152475954728482",
+          "size": "207"
+        }
+      }
+    },
+    "1276944": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8676710764222584005",
+          "size": "207"
+        }
+      }
+    },
+    "1276945": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "1962403466025819538",
+          "size": "207"
+        }
+      }
+    },
+    "1276946": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7404839377196390427",
+          "size": "207"
+        }
+      }
+    },
+    "1276947": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4988107019324951480",
+          "size": "207"
+        }
+      }
+    },
+    "1276948": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "740601182547857990",
+          "size": "207"
+        }
+      }
+    },
+    "1276949": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5910526862675349379",
+          "size": "207"
+        }
+      }
+    },
+    "1276950": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "58485920832411525",
+          "size": "207"
+        }
+      }
+    },
+    "1276951": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4007557153699093107",
+          "size": "207"
+        }
+      }
+    },
+    "1276960": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "3373225400227618699",
+          "size": "205"
+        }
+      }
+    },
+    "1276961": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "904463543900474550",
+          "size": "205"
+        }
+      }
+    },
+    "1276962": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "171740206058059156",
+          "size": "205"
+        }
+      }
+    },
+    "1276963": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7880371010077244552",
+          "size": "205"
+        }
+      }
+    },
+    "1276964": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8405245584576418551",
+          "size": "205"
+        }
+      }
+    },
+    "1276965": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "3141434712726604786",
+          "size": "205"
+        }
+      }
+    },
+    "1276966": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "288806837185686119",
+          "size": "205"
+        }
+      }
+    },
+    "1276967": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4931504251023592997",
+          "size": "205"
+        }
+      }
+    },
+    "1276968": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2218652606665818602",
+          "size": "205"
+        }
+      }
+    },
+    "1276969": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "711706575276955594",
+          "size": "205"
+        }
+      }
+    },
+    "1276970": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5800741897138928140",
+          "size": "205"
+        }
+      }
+    },
+    "1276971": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7910731398344451971",
+          "size": "205"
+        }
+      }
+    },
+    "1276980": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5157794876455757335",
+          "size": "207"
+        }
+      }
+    },
+    "1276981": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7038559158090672381",
+          "size": "207"
+        }
+      }
+    },
+    "1276982": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5467904705221065467",
+          "size": "207"
+        }
+      }
+    },
+    "1276983": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2915395497129894446",
+          "size": "207"
+        }
+      }
+    },
+    "1276984": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7314486080655998380",
+          "size": "207"
+        }
+      }
+    },
+    "1276985": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5574997351517055396",
+          "size": "207"
+        }
+      }
+    },
+    "1276986": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "9184553502356435840",
+          "size": "207"
+        }
+      }
+    },
+    "1276987": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5689368205292952984",
+          "size": "207"
+        }
+      }
+    },
+    "1276988": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "6880244344126767606",
+          "size": "207"
+        }
+      }
+    },
+    "1276989": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5683997674220526566",
+          "size": "207"
+        }
+      }
+    },
+    "1276990": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4840522730242727817",
+          "size": "207"
+        }
+      }
+    },
+    "1276991": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5583330323908170752",
+          "size": "207"
+        }
+      }
+    },
+    "1277000": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "9008508770248271278",
+          "size": "207"
+        }
+      }
+    },
+    "1277001": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5627938216587220944",
+          "size": "207"
+        }
+      }
+    },
+    "1277002": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2845838032828787436",
+          "size": "207"
+        }
+      }
+    },
+    "1277003": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7485616906029489831",
+          "size": "207"
+        }
+      }
+    },
+    "1277004": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "6438894928042359864",
+          "size": "207"
+        }
+      }
+    },
+    "1277005": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5643239877949005998",
+          "size": "207"
+        }
+      }
+    },
+    "1277006": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5821429518505440230",
+          "size": "207"
+        }
+      }
+    },
+    "1277007": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "3464933931786430342",
+          "size": "207"
+        }
+      }
+    },
+    "1277008": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7323057193122362050",
+          "size": "207"
+        }
+      }
+    },
+    "1277009": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2981626549977600983",
+          "size": "207"
+        }
+      }
+    },
+    "1277020": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "673014866185137298",
+          "size": "207"
+        }
+      }
+    },
+    "1277021": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8874310982080589143",
+          "size": "207"
+        }
+      }
+    },
+    "1277022": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8292679587716402855",
+          "size": "207"
+        }
+      }
+    },
+    "1277023": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4546639915991340860",
+          "size": "207"
+        }
+      }
+    },
+    "1277024": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "6523170316932347708",
+          "size": "207"
+        }
+      }
+    },
+    "1277025": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "9193391038746787754",
+          "size": "207"
+        }
+      }
+    },
+    "1277026": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8412430344268926156",
+          "size": "207"
+        }
+      }
+    },
+    "1277027": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "738803481736316564",
+          "size": "207"
+        }
+      }
+    },
+    "1277028": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5469913080843878539",
+          "size": "207"
+        }
+      }
+    },
+    "1277029": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "4757173540653704648",
+          "size": "207"
+        }
+      }
+    },
+    "1277030": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8092221007795059891",
+          "size": "207"
+        }
+      }
+    },
+    "1277031": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2100212834282816064",
+          "size": "207"
+        }
+      }
+    },
+    "1277040": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5925974092013194913",
+          "size": "207"
+        }
+      }
+    },
+    "1277041": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "3080481614081291389",
+          "size": "207"
+        }
+      }
+    },
+    "1277042": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "2352534588065124529",
+          "size": "207"
+        }
+      }
+    },
+    "1277043": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "1024195867706260014",
+          "size": "207"
+        }
+      }
+    },
+    "1277044": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "551413099187343965",
+          "size": "207"
+        }
+      }
+    },
+    "1277045": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "1156373570140536123",
+          "size": "207"
+        }
+      }
+    },
+    "1277046": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "6135512750757700865",
+          "size": "207"
+        }
+      }
+    },
+    "1277047": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "8016969571309461966",
+          "size": "207"
+        }
+      }
+    },
+    "1277048": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "365876245565934165",
+          "size": "207"
+        }
+      }
+    },
+    "1277049": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "5284941833546291750",
+          "size": "207"
+        }
+      }
+    },
+    "1277050": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "7006746036466336266",
+          "size": "207"
+        }
+      }
+    },
+    "1277051": {
+      "manifests": {
+        "public": {
+          "download": "192",
+          "gid": "1154277164389555118",
+          "size": "207"
+        }
+      }
+    }
+  },
+  "extended": {
+    "allowmicrotxnfromrestrictedcountries": "0",
+    "developer": "DICE",
+    "dlcavailableonstore": "1",
+    "listofdlc": "1238870,1238871,1272640,1272641,1272642,1272643,1272644,1272645,1272650,1272654,1272657,1276020,1315430,1315431,1315432,1315433,1315434,1315435,1315440,1315441,1315442,1315443,1315470,1315471,1315472,1315480",
+    "microtxnrestrictedcountries": "RU,BY",
+    "publisher": "Electronic Arts"
+  }
+}

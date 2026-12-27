@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798266411,
-  "total_games": 26,
-  "total_dlcs": 373,
+  "updated_at": 1798355301,
+  "total_games": 27,
+  "total_dlcs": 399,
   "games": {
     "1004640": [
       "3589750",
@@ -15,6 +15,34 @@
       "1264171",
       "1264172",
       "1438690"
+    ],
+    "1238860": [
+      "1238870",
+      "1238871",
+      "1272640",
+      "1272641",
+      "1272642",
+      "1272643",
+      "1272644",
+      "1272645",
+      "1272650",
+      "1272654",
+      "1272657",
+      "1276020",
+      "1315430",
+      "1315431",
+      "1315432",
+      "1315433",
+      "1315434",
+      "1315435",
+      "1315440",
+      "1315441",
+      "1315442",
+      "1315443",
+      "1315470",
+      "1315471",
+      "1315472",
+      "1315480"
     ],
     "1244460": [
       "1336320",
@@ -2392,6 +2420,24 @@
       "store_visible": false,
       "metadata_file": "239140/DLCs/1184351.json"
     },
+    "1238870": {
+      "appid": "1238870",
+      "name": "AppID 1238870",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1238870.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1238871": {
+      "appid": "1238871",
+      "name": "Battlefield 4™ Ultimate Shortcut Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238871/header.jpg",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1238871.json",
+      "metadata_status": "appinfo"
+    },
     "1241570": {
       "appid": "1241570",
       "name": "Dying Light - 5th Anniversary Bundle",
@@ -2462,6 +2508,96 @@
       "store_visible": false,
       "metadata_file": "239140/DLCs/1272090.json"
     },
+    "1272640": {
+      "appid": "1272640",
+      "name": "AppID 1272640",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272640.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1272641": {
+      "appid": "1272641",
+      "name": "AppID 1272641",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272641.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1272642": {
+      "appid": "1272642",
+      "name": "AppID 1272642",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272642.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1272643": {
+      "appid": "1272643",
+      "name": "AppID 1272643",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272643.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1272644": {
+      "appid": "1272644",
+      "name": "AppID 1272644",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272644.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1272645": {
+      "appid": "1272645",
+      "name": "AppID 1272645",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272645.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1272650": {
+      "appid": "1272650",
+      "name": "Battlefield 4™ Community Operations",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272650/header.jpg",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272650.json",
+      "metadata_status": "appinfo"
+    },
+    "1272654": {
+      "appid": "1272654",
+      "name": "Battlefield 4™ Night Operations",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272654/header.jpg",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272654.json",
+      "metadata_status": "appinfo"
+    },
+    "1272657": {
+      "appid": "1272657",
+      "name": "Battlefield 4™ Legacy Operations",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1272657/header.jpg",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1272657.json",
+      "metadata_status": "appinfo"
+    },
+    "1276020": {
+      "appid": "1276020",
+      "name": "AppID 1276020",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1276020.json",
+      "metadata_status": "parent_appinfo"
+    },
     "1300710": {
       "appid": "1300710",
       "name": "Dying Light - Hellraid",
@@ -2469,6 +2605,132 @@
       "parent": "239140",
       "store_visible": false,
       "metadata_file": "239140/DLCs/1300710.json"
+    },
+    "1315430": {
+      "appid": "1315430",
+      "name": "Battlefield 4™ DMR Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315430.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315431": {
+      "appid": "1315431",
+      "name": "Battlefield 4™ Handgun Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315431.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315432": {
+      "appid": "1315432",
+      "name": "Battlefield 4™ Shotgun Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315432.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315433": {
+      "appid": "1315433",
+      "name": "Battlefield 4™ Grenade Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315433.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315434": {
+      "appid": "1315434",
+      "name": "Battlefield 4™ Carbine Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315434.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315435": {
+      "appid": "1315435",
+      "name": "Battlefield 4™ Engineer Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315435.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315440": {
+      "appid": "1315440",
+      "name": "Battlefield 4™ Ground & Sea Vehicle Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315440.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315441": {
+      "appid": "1315441",
+      "name": "Battlefield 4™ Air Vehicle Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315441.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315442": {
+      "appid": "1315442",
+      "name": "Battlefield 4™ Weapon Shortcut Bundle",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315442.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315443": {
+      "appid": "1315443",
+      "name": "Battlefield 4™ Vehicle Shortcut Bundle",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315443.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315470": {
+      "appid": "1315470",
+      "name": "Battlefield 4™ Assault Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315470.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315471": {
+      "appid": "1315471",
+      "name": "Battlefield 4™ Recon Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315471.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315472": {
+      "appid": "1315472",
+      "name": "Battlefield 4™ Support Shortcut Kit",
+      "image": "",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315472.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "1315480": {
+      "appid": "1315480",
+      "name": "Battlefield 4™ Soldier Shortcut Bundle",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1315480/header.jpg",
+      "parent": "1238860",
+      "store_visible": false,
+      "metadata_file": "1238860/DLCs/1315480.json",
+      "metadata_status": "appinfo"
     },
     "1336220": {
       "appid": "1336220",
@@ -3654,6 +3916,14 @@
       "full_appinfo": 1,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1238860": {
+      "discovered": 26,
+      "stored": 26,
+      "full_appinfo": 5,
+      "steam_store": 0,
+      "parent_appinfo": 21,
       "missing_files": []
     }
   }
