@@ -694,6 +694,423 @@
     "added_ts": 1794917879
   },
   {
+    "id": "game-1238860",
+    "appid": 1238860,
+    "name": "Battlefield 4™ ",
+    "developer": "DICE",
+    "publisher": "Electronic Arts",
+    "installdir": "Battlefield 4",
+    "launch_exes": [
+      "steam2ea://launchgame/1238860?platform=steam&theme=bf4",
+      "1238860?platform=steam&theme=bf4"
+    ],
+    "launch_exe": "steam2ea://launchgame/1238860?platform=steam&theme=bf4",
+    "launch_exe_after_fix": "",
+    "build_id": "27214722",
+    "has_metadata": true,
+    "depot_base": 1238861,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1238860/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1238860/header.jpg",
+    "platforms": [
+      "Windows (64-bit)",
+      "Windows (32-bit)"
+    ],
+    "versions": [
+      {
+        "id": "27214722",
+        "branch": "public",
+        "label": "Public - Build 27214722 (12/08/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228984",
+          "228990",
+          "1238861",
+          "1238862",
+          "1238863",
+          "1238864",
+          "1238865",
+          "1238866",
+          "1238867",
+          "1238868",
+          "1238869",
+          "1238872",
+          "1238873",
+          "1238874",
+          "1238875",
+          "1272641",
+          "1272642",
+          "1272643",
+          "1272644",
+          "1272645",
+          "1272650",
+          "1272654",
+          "1272657",
+          "1272658",
+          "1272659",
+          "1276900",
+          "1276901",
+          "1276902",
+          "1276903",
+          "1276904",
+          "1276905",
+          "1276906",
+          "1276907",
+          "1276908",
+          "1276909",
+          "1276910",
+          "1276911",
+          "1276920",
+          "1276921",
+          "1276922",
+          "1276923",
+          "1276924",
+          "1276925",
+          "1276926",
+          "1276927",
+          "1276928",
+          "1276929",
+          "1276930",
+          "1276931",
+          "1276940",
+          "1276941",
+          "1276942",
+          "1276943",
+          "1276944",
+          "1276945",
+          "1276946",
+          "1276947",
+          "1276948",
+          "1276949",
+          "1276950",
+          "1276951",
+          "1276960",
+          "1276961",
+          "1276962",
+          "1276963",
+          "1276964",
+          "1276965",
+          "1276966",
+          "1276967",
+          "1276968",
+          "1276969",
+          "1276970",
+          "1276971",
+          "1276980",
+          "1276981",
+          "1276982",
+          "1276983",
+          "1276984",
+          "1276985",
+          "1276986",
+          "1276987",
+          "1276988",
+          "1276989",
+          "1276990",
+          "1276991",
+          "1277000",
+          "1277001",
+          "1277002",
+          "1277003",
+          "1277004",
+          "1277005",
+          "1277006",
+          "1277007",
+          "1277008",
+          "1277009",
+          "1277020",
+          "1277021",
+          "1277022",
+          "1277023",
+          "1277024",
+          "1277025",
+          "1277026",
+          "1277027",
+          "1277028",
+          "1277029",
+          "1277030",
+          "1277031",
+          "1277040",
+          "1277041",
+          "1277042",
+          "1277043",
+          "1277044",
+          "1277045",
+          "1277046",
+          "1277047",
+          "1277048",
+          "1277049",
+          "1277050",
+          "1277051",
+          "3340991"
+        ],
+        "languages": [
+          {
+            "id": 1238862,
+            "key": "lang:english",
+            "lang": "english",
+            "label": "English (Default)",
+            "source": "depot",
+            "is_default": true
+          },
+          {
+            "id": 1238863,
+            "key": "lang:french",
+            "lang": "french",
+            "label": "Français (French)",
+            "source": "depot"
+          },
+          {
+            "id": 1238864,
+            "key": "lang:italian",
+            "lang": "italian",
+            "label": "Italiano (Italian)",
+            "source": "depot"
+          },
+          {
+            "id": 1238865,
+            "key": "lang:german",
+            "lang": "german",
+            "label": "Deutsch (German)",
+            "source": "depot"
+          },
+          {
+            "id": 1238866,
+            "key": "lang:spanish",
+            "lang": "spanish",
+            "label": "Español (Spanish)",
+            "source": "depot"
+          },
+          {
+            "id": 1238867,
+            "key": "lang:polish",
+            "lang": "polish",
+            "label": "Polski (Polish)",
+            "source": "depot"
+          },
+          {
+            "id": 1238868,
+            "key": "lang:russian",
+            "lang": "russian",
+            "label": "Русский (Russian)",
+            "source": "depot"
+          },
+          {
+            "id": 1238869,
+            "key": "lang:brazilian",
+            "lang": "brazilian",
+            "label": "Português (Brazilian)",
+            "source": "depot"
+          },
+          {
+            "id": 1238872,
+            "key": "lang:japanese",
+            "lang": "japanese",
+            "label": "日本語 (Japanese)",
+            "source": "depot"
+          },
+          {
+            "id": 1238873,
+            "key": "lang:czech",
+            "lang": "czech",
+            "label": "Čeština (Czech)",
+            "source": "depot"
+          },
+          {
+            "id": 1238874,
+            "key": "lang:koreana",
+            "lang": "koreana",
+            "label": "한국어 (Korean)",
+            "source": "depot"
+          },
+          {
+            "id": 1238875,
+            "key": "lang:tchinese",
+            "lang": "tchinese",
+            "label": "繁體中文 (Traditional Chinese)",
+            "source": "depot"
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 1238862,
+        "key": "lang:english",
+        "lang": "english",
+        "label": "English (Default)",
+        "source": "depot",
+        "is_default": true
+      },
+      {
+        "id": 1238863,
+        "key": "lang:french",
+        "lang": "french",
+        "label": "Français (French)",
+        "source": "depot"
+      },
+      {
+        "id": 1238864,
+        "key": "lang:italian",
+        "lang": "italian",
+        "label": "Italiano (Italian)",
+        "source": "depot"
+      },
+      {
+        "id": 1238865,
+        "key": "lang:german",
+        "lang": "german",
+        "label": "Deutsch (German)",
+        "source": "depot"
+      },
+      {
+        "id": 1238866,
+        "key": "lang:spanish",
+        "lang": "spanish",
+        "label": "Español (Spanish)",
+        "source": "depot"
+      },
+      {
+        "id": 1238867,
+        "key": "lang:polish",
+        "lang": "polish",
+        "label": "Polski (Polish)",
+        "source": "depot"
+      },
+      {
+        "id": 1238868,
+        "key": "lang:russian",
+        "lang": "russian",
+        "label": "Русский (Russian)",
+        "source": "depot"
+      },
+      {
+        "id": 1238869,
+        "key": "lang:brazilian",
+        "lang": "brazilian",
+        "label": "Português (Brazilian)",
+        "source": "depot"
+      },
+      {
+        "id": 1238872,
+        "key": "lang:japanese",
+        "lang": "japanese",
+        "label": "日本語 (Japanese)",
+        "source": "depot"
+      },
+      {
+        "id": 1238873,
+        "key": "lang:czech",
+        "lang": "czech",
+        "label": "Čeština (Czech)",
+        "source": "depot"
+      },
+      {
+        "id": 1238874,
+        "key": "lang:koreana",
+        "lang": "koreana",
+        "label": "한국어 (Korean)",
+        "source": "depot"
+      },
+      {
+        "id": 1238875,
+        "key": "lang:tchinese",
+        "lang": "tchinese",
+        "label": "繁體中文 (Traditional Chinese)",
+        "source": "depot"
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 1238862,
+        "key": "lang:english",
+        "lang": "english",
+        "label": "English (Default)",
+        "source": "depot",
+        "is_default": true
+      },
+      {
+        "id": 1238863,
+        "key": "lang:french",
+        "lang": "french",
+        "label": "Français (French)",
+        "source": "depot"
+      },
+      {
+        "id": 1238864,
+        "key": "lang:italian",
+        "lang": "italian",
+        "label": "Italiano (Italian)",
+        "source": "depot"
+      },
+      {
+        "id": 1238865,
+        "key": "lang:german",
+        "lang": "german",
+        "label": "Deutsch (German)",
+        "source": "depot"
+      },
+      {
+        "id": 1238866,
+        "key": "lang:spanish",
+        "lang": "spanish",
+        "label": "Español (Spanish)",
+        "source": "depot"
+      },
+      {
+        "id": 1238867,
+        "key": "lang:polish",
+        "lang": "polish",
+        "label": "Polski (Polish)",
+        "source": "depot"
+      },
+      {
+        "id": 1238868,
+        "key": "lang:russian",
+        "lang": "russian",
+        "label": "Русский (Russian)",
+        "source": "depot"
+      },
+      {
+        "id": 1238869,
+        "key": "lang:brazilian",
+        "lang": "brazilian",
+        "label": "Português (Brazilian)",
+        "source": "depot"
+      },
+      {
+        "id": 1238872,
+        "key": "lang:japanese",
+        "lang": "japanese",
+        "label": "日本語 (Japanese)",
+        "source": "depot"
+      },
+      {
+        "id": 1238873,
+        "key": "lang:czech",
+        "lang": "czech",
+        "label": "Čeština (Czech)",
+        "source": "depot"
+      },
+      {
+        "id": 1238874,
+        "key": "lang:koreana",
+        "lang": "koreana",
+        "label": "한국어 (Korean)",
+        "source": "depot"
+      },
+      {
+        "id": 1238875,
+        "key": "lang:tchinese",
+        "lang": "tchinese",
+        "label": "繁體中文 (Traditional Chinese)",
+        "source": "depot"
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798355267
+  },
+  {
     "id": "game-1244460",
     "appid": 1244460,
     "name": "Jurassic World Evolution 2",
