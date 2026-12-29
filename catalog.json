@@ -1976,6 +1976,73 @@
     "added_ts": 1794932707
   },
   {
+    "id": "game-1766060",
+    "appid": 1766060,
+    "name": "HumanitZ",
+    "developer": "Yodubzz Studios",
+    "publisher": "indie.io",
+    "installdir": "HumanitZ",
+    "launch_exes": [
+      "HumanitZ.exe"
+    ],
+    "launch_exe": "HumanitZ.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "26602321",
+    "has_metadata": true,
+    "depot_base": 1766061,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1766060/0a0555e668da3348220fae03d5de62755e4acc9e/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1766060/f6d26a2b241d9cb955c735738d45e5a6d4d78c25/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "26602321",
+        "branch": "public HumanitZ Hotfix 1.1Z",
+        "label": "public HumanitZ Hotfix 1.1Z - Build 26602321 (11/12/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "228990",
+          "1766061"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798553219
+  },
+  {
     "id": "game-1774580",
     "appid": 1774580,
     "name": "STAR WARS Jedi: Survivor™",
