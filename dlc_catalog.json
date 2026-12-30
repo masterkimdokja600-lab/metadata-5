@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798605926,
+  "updated_at": 1798624271,
   "total_games": 28,
   "total_dlcs": 407,
   "games": {
@@ -3750,15 +3750,17 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4711720/b533b7d0ac83619e12b1c773cf852c2b23e05e6c/header.jpg",
       "parent": "2584270",
       "store_visible": false,
-      "metadata_file": "2584270/DLCs/4711720.json"
+      "metadata_file": "2584270/DLCs/4711720.json",
+      "metadata_status": "appinfo"
     },
     "4711730": {
       "appid": "4711730",
       "name": "Mortal Shell II - Pre-order Bonus",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4711730/header.jpg",
+      "image": "",
       "parent": "2584270",
       "store_visible": false,
-      "metadata_file": "2584270/DLCs/4711730.json"
+      "metadata_file": "2584270/DLCs/4711730.json",
+      "metadata_status": "appinfo"
     },
     "4759250": {
       "appid": "4759250",
@@ -4012,6 +4014,14 @@
       "discovered": 8,
       "stored": 8,
       "full_appinfo": 8,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "2584270": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 2,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

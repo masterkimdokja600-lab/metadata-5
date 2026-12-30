@@ -2,6 +2,24 @@
   "_lastChecked": 1794973467,
   "_history": [
     {
+      "buildId": "27498299",
+      "branch": "public Mortal Shell 2 v1.19 Update",
+      "timeUpdated": 1797581723,
+      "firstSeen": 1798624232,
+      "manifests": {
+        "228989": {
+          "gid": "2779919052309208394",
+          "size": 25781643,
+          "download": 25230608
+        },
+        "2584271": {
+          "gid": "1137884223970285488",
+          "size": 73142008103,
+          "download": 71441316240
+        }
+      }
+    },
+    {
       "buildId": "26640691",
       "branch": "public Mortal Shell 2 Hotfix: Nov 16, 2026",
       "timeUpdated": 1794562763,
