@@ -2702,6 +2702,86 @@
     "added_ts": 1794740855
   },
   {
+    "id": "game-2239550",
+    "appid": 2239550,
+    "name": "Watch Dogs: Legion",
+    "developer": "Ubisoft Toronto",
+    "publisher": "Ubisoft",
+    "installdir": "WatchDogs_Legion",
+    "launch_exes": [
+      "bin\\WatchDogsLegion.exe",
+      "WatchDogsLegion.exe"
+    ],
+    "launch_exe": "bin\\WatchDogsLegion.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "12637957",
+    "has_metadata": true,
+    "depot_base": 2239551,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2239550/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2239550/header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "12637957",
+        "branch": "public",
+        "label": "Public - Build 12637957 (10/26/2023)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228984",
+          "228988",
+          "228990",
+          "1716751",
+          "2239551",
+          "2239553",
+          "2239554",
+          "2239555",
+          "2239556",
+          "2239557",
+          "2239558",
+          "2239559",
+          "2239578",
+          "2239579",
+          "2239581"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798605922
+  },
+  {
     "id": "game-2272360",
     "appid": 2272360,
     "name": "Warhammer 40,000: Dawn of War IV",
