@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798355301,
-  "total_games": 27,
-  "total_dlcs": 399,
+  "updated_at": 1798605926,
+  "total_games": 28,
+  "total_dlcs": 407,
   "games": {
     "1004640": [
       "3589750",
@@ -196,6 +196,16 @@
       "548420",
       "548421",
       "2076560"
+    ],
+    "2239550": [
+      "2239570",
+      "2239571",
+      "2239573",
+      "2239574",
+      "2239575",
+      "2239576",
+      "2239577",
+      "2239580"
     ],
     "2272360": [
       "4759250"
@@ -3157,6 +3167,78 @@
       "store_visible": false,
       "metadata_file": "1244460/DLCs/2177430.json"
     },
+    "2239570": {
+      "appid": "2239570",
+      "name": "Watch Dogs: Legion Gold Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2239550",
+      "store_visible": false,
+      "metadata_file": "2239550/DLCs/2239570.json",
+      "metadata_status": "appinfo"
+    },
+    "2239571": {
+      "appid": "2239571",
+      "name": "Watch Dogs: Legion Deluxe Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2239550",
+      "store_visible": false,
+      "metadata_file": "2239550/DLCs/2239571.json",
+      "metadata_status": "appinfo"
+    },
+    "2239573": {
+      "appid": "2239573",
+      "name": "Watch Dogs: Legion Ultimate Edition Ubisoft Activation",
+      "image": "",
+      "parent": "2239550",
+      "store_visible": false,
+      "metadata_file": "2239550/DLCs/2239573.json",
+      "metadata_status": "appinfo"
+    },
+    "2239574": {
+      "appid": "2239574",
+      "name": "Watch Dogs: Legion Season Pass Ubisoft Activation",
+      "image": "",
+      "parent": "2239550",
+      "store_visible": false,
+      "metadata_file": "2239550/DLCs/2239574.json",
+      "metadata_status": "appinfo"
+    },
+    "2239575": {
+      "appid": "2239575",
+      "name": "Watch Dogs: Legion Season Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2239575/header.jpg",
+      "parent": "2239550",
+      "store_visible": false,
+      "metadata_file": "2239550/DLCs/2239575.json",
+      "metadata_status": "appinfo"
+    },
+    "2239576": {
+      "appid": "2239576",
+      "name": "Watch Dogs: Legion DLC Bloodline Ubisoft Activation",
+      "image": "",
+      "parent": "2239550",
+      "store_visible": false,
+      "metadata_file": "2239550/DLCs/2239576.json",
+      "metadata_status": "appinfo"
+    },
+    "2239577": {
+      "appid": "2239577",
+      "name": "Watch Dogs: Legion DLC Bloodline",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2239577/header.jpg",
+      "parent": "2239550",
+      "store_visible": false,
+      "metadata_file": "2239550/DLCs/2239577.json",
+      "metadata_status": "appinfo"
+    },
+    "2239580": {
+      "appid": "2239580",
+      "name": "Watch Dogs: Legion Ubisoft Activation",
+      "image": "",
+      "parent": "2239550",
+      "store_visible": false,
+      "metadata_file": "2239550/DLCs/2239580.json",
+      "metadata_status": "appinfo"
+    },
     "2314000": {
       "appid": "2314000",
       "name": "Jurassic World Evolution 2: Feathered Species Pack",
@@ -3924,6 +4006,14 @@
       "full_appinfo": 5,
       "steam_store": 0,
       "parent_appinfo": 21,
+      "missing_files": []
+    },
+    "2239550": {
+      "discovered": 8,
+      "stored": 8,
+      "full_appinfo": 8,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
