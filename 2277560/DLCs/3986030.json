@@ -1,0 +1,50 @@
+{
+  "_change_number": 35807711,
+  "_missing_token": false,
+  "_sha": "63dc9b8e06ae12a99e35cc908c30b48de81a44f4",
+  "_size": 989,
+  "appid": "3986030",
+  "common": {
+    "gameid": "3986030",
+    "name": "WUCHANG: Fallen Feathers Deluxe Expansion Pack 1",
+    "name_localized": {
+      "japanese": "明末：ウツロノハネ - デラックス拡張パック#1",
+      "koreana": "명말: 공허의 깃털 디럭스 확장팩 1",
+      "schinese": "《明末：渊虚之羽》豪华扩充包 1",
+      "tchinese": "《明末：淵虛之羽》豪華擴充包 #1"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2277560",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "29482",
+      "1": "7208",
+      "10": "19",
+      "11": "122",
+      "12": "4106",
+      "13": "4747",
+      "14": "4182",
+      "15": "4342",
+      "16": "21",
+      "17": "3993",
+      "18": "1742",
+      "19": "4166",
+      "2": "4231",
+      "3": "4026",
+      "4": "1646",
+      "5": "1697",
+      "6": "3834",
+      "7": "1695",
+      "8": "4604",
+      "9": "4345"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2277560",
+    "mustownapptopurchase": "2277560"
+  }
+}

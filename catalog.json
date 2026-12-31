@@ -2913,6 +2913,74 @@
     "added_ts": 1796090713
   },
   {
+    "id": "game-2277560",
+    "appid": 2277560,
+    "name": "WUCHANG: Fallen Feathers",
+    "developer": "Leenzee",
+    "publisher": "505 Games",
+    "installdir": "Wuchang Fallen Feathers",
+    "launch_exes": [
+      "Project_Plague.exe"
+    ],
+    "launch_exe": "Project_Plague.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "20781879",
+    "has_metadata": true,
+    "depot_base": 2277561,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2277560/f76b753512a5e146dadb4c2dc4a33775221b7fb7/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2277560/7dbbe47ac51463eb1627581f5c048b94ef856d5c/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)",
+      "Windows (32-bit)"
+    ],
+    "versions": [
+      {
+        "id": "20781879",
+        "branch": "public WUCHANG: Fallen Feathers - Version 1.7 Update",
+        "label": "public WUCHANG: Fallen Feathers - Version 1.7 Update - Build 20781879 (11/13/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "2277561"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798695356
+  },
+  {
     "id": "game-239140",
     "appid": 239140,
     "name": "Dying Light",
