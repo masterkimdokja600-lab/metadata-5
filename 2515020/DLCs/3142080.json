@@ -1,0 +1,26 @@
+{
+  "_change_number": 25262978,
+  "_missing_token": false,
+  "_sha": "c65c0c0c01d380b7a35ae2e6e25d5c92597961be",
+  "_size": 400,
+  "appid": "3142080",
+  "common": {
+    "gameid": "3142080",
+    "name": "FINAL FANTASY XVI - Brave Blade",
+    "osarch": "64",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2515020",
+    "releasestate": "released",
+    "store_tags": {
+      "0": "19",
+      "1": "122"
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2515020",
+    "mustownapptopurchase": "2515020"
+  }
+}
