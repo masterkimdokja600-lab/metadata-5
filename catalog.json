@@ -5925,6 +5925,82 @@
     "added_ts": 1795326114
   },
   {
+    "id": "game-782330",
+    "appid": 782330,
+    "name": "DOOM Eternal",
+    "developer": "id Software",
+    "publisher": "Bethesda Softworks",
+    "installdir": "DOOMEternal",
+    "launch_exes": [
+      "launcher/idTechLauncher.exe",
+      "idTechLauncher.exe"
+    ],
+    "launch_exe": "launcher/idTechLauncher.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "25216728",
+    "has_metadata": true,
+    "depot_base": 782332,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/782330/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "25216728",
+        "branch": "public",
+        "label": "Public - Build 25216728 (09/10/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228988",
+          "228990",
+          "782332",
+          "782333",
+          "782334",
+          "782335",
+          "782336",
+          "782337",
+          "782338",
+          "782339",
+          "1098294"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798693029
+  },
+  {
     "id": "game-834530",
     "appid": 834530,
     "name": "Yakuza Kiwami (Legacy)",
