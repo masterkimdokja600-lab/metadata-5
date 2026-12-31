@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798694731,
-  "total_games": 30,
-  "total_dlcs": 430,
+  "updated_at": 1798695360,
+  "total_games": 31,
+  "total_dlcs": 435,
   "games": {
     "1004640": [
       "3589750",
@@ -209,6 +209,13 @@
     ],
     "2272360": [
       "4759250"
+    ],
+    "2277560": [
+      "3653760",
+      "3653770",
+      "3653780",
+      "3653790",
+      "3986030"
     ],
     "239140": [
       "302100",
@@ -3783,6 +3790,42 @@
       "store_visible": false,
       "metadata_file": "2958130/DLCs/3651200.json"
     },
+    "3653760": {
+      "appid": "3653760",
+      "name": "WUCHANG: Fallen Feathers - Full-Grown Red Mercury",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3653760/7dbbe47ac51463eb1627581f5c048b94ef856d5c/header.jpg",
+      "parent": "2277560",
+      "store_visible": false,
+      "metadata_file": "2277560/DLCs/3653760.json",
+      "metadata_status": "appinfo"
+    },
+    "3653770": {
+      "appid": "3653770",
+      "name": "WUCHANG: Fallen Feathers - Glistening Red Mercury",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3653770/7dbbe47ac51463eb1627581f5c048b94ef856d5c/header.jpg",
+      "parent": "2277560",
+      "store_visible": false,
+      "metadata_file": "2277560/DLCs/3653770.json",
+      "metadata_status": "appinfo"
+    },
+    "3653780": {
+      "appid": "3653780",
+      "name": "WUCHANG: Fallen Feathers Night & White Cosmetics and Weapon Pack",
+      "image": "",
+      "parent": "2277560",
+      "store_visible": false,
+      "metadata_file": "2277560/DLCs/3653780.json",
+      "metadata_status": "appinfo"
+    },
+    "3653790": {
+      "appid": "3653790",
+      "name": "WUCHANG: Fallen Feathers Deluxe Upgrade Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3653790/b86c0acb0003bab2c8c089c9c5b4d7d5447fbf97/header.jpg",
+      "parent": "2277560",
+      "store_visible": false,
+      "metadata_file": "2277560/DLCs/3653790.json",
+      "metadata_status": "appinfo"
+    },
     "3871320": {
       "appid": "3871320",
       "name": "Warhammer 40,000: Space Marine 2 - Season Pass 2",
@@ -3871,6 +3914,15 @@
       "parent": "2183900",
       "store_visible": false,
       "metadata_file": "2183900/DLCs/3871410.json",
+      "metadata_status": "appinfo"
+    },
+    "3986030": {
+      "appid": "3986030",
+      "name": "WUCHANG: Fallen Feathers Deluxe Expansion Pack 1",
+      "image": "",
+      "parent": "2277560",
+      "store_visible": false,
+      "metadata_file": "2277560/DLCs/3986030.json",
       "metadata_status": "appinfo"
     },
     "4031020": {
@@ -4272,6 +4324,14 @@
       "discovered": 6,
       "stored": 6,
       "full_appinfo": 6,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "2277560": {
+      "discovered": 5,
+      "stored": 5,
+      "full_appinfo": 5,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
