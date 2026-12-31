@@ -3280,6 +3280,75 @@
     "added_ts": 1797782356
   },
   {
+    "id": "game-2515020",
+    "appid": 2515020,
+    "name": "FINAL FANTASY XVI",
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "installdir": "FINAL FANTASY XVI",
+    "launch_exes": [
+      "ffxvi.exe",
+      "ffxvi_original.exe"
+    ],
+    "launch_exe": "ffxvi.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "17373708",
+    "has_metadata": true,
+    "depot_base": 2515021,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2515020/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2515020/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "17373708",
+        "branch": "public Version Update 1.03",
+        "label": "public Version Update 1.03 - Build 17373708 (02/15/2025)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "2515021",
+          "2515022",
+          "2744050",
+          "2744060"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1798694726
+  },
+  {
     "id": "game-2584270",
     "appid": 2584270,
     "name": "Mortal Shell II",

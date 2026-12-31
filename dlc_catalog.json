@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798693034,
-  "total_games": 29,
-  "total_dlcs": 424,
+  "updated_at": 1798694731,
+  "total_games": 30,
+  "total_dlcs": 430,
   "games": {
     "1004640": [
       "3589750",
@@ -280,6 +280,14 @@
       "4227160",
       "4227170",
       "4911490"
+    ],
+    "2515020": [
+      "2744050",
+      "2744060",
+      "2886900",
+      "3142080",
+      "3142090",
+      "3142100"
     ],
     "2584270": [
       "4711720",
@@ -3451,6 +3459,24 @@
       "store_visible": false,
       "metadata_file": "1244460/DLCs/2610980.json"
     },
+    "2744050": {
+      "appid": "2744050",
+      "name": "FINAL FANTASY XVI Echoes of the Fallen",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2744050/header.jpg",
+      "parent": "2515020",
+      "store_visible": false,
+      "metadata_file": "2515020/DLCs/2744050.json",
+      "metadata_status": "appinfo"
+    },
+    "2744060": {
+      "appid": "2744060",
+      "name": "FINAL FANTASY XVI The Rising Tide",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2744060/header.jpg",
+      "parent": "2515020",
+      "store_visible": false,
+      "metadata_file": "2515020/DLCs/2744060.json",
+      "metadata_status": "appinfo"
+    },
     "2792140": {
       "appid": "2792140",
       "name": "Warhammer 40,000: Space Marine 2 - Ultramarines Champion Pack",
@@ -3513,6 +3539,15 @@
       "store_visible": false,
       "metadata_file": "1244460/DLCs/2806860.json"
     },
+    "2886900": {
+      "appid": "2886900",
+      "name": "FINAL FANTASY XVI Expansion Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2886900/header.jpg",
+      "parent": "2515020",
+      "store_visible": false,
+      "metadata_file": "2515020/DLCs/2886900.json",
+      "metadata_status": "appinfo"
+    },
     "2897800": {
       "appid": "2897800",
       "name": "Jurassic World Evolution 2: Park Managers' Collection Pack",
@@ -3568,6 +3603,33 @@
       "parent": "2999030",
       "store_visible": false,
       "metadata_file": "2999030/DLCs/3140320.json"
+    },
+    "3142080": {
+      "appid": "3142080",
+      "name": "FINAL FANTASY XVI - Brave Blade",
+      "image": "",
+      "parent": "2515020",
+      "store_visible": false,
+      "metadata_file": "2515020/DLCs/3142080.json",
+      "metadata_status": "appinfo"
+    },
+    "3142090": {
+      "appid": "3142090",
+      "name": "FINAL FANTASY XVI - Cait Sith Charm",
+      "image": "",
+      "parent": "2515020",
+      "store_visible": false,
+      "metadata_file": "2515020/DLCs/3142090.json",
+      "metadata_status": "appinfo"
+    },
+    "3142100": {
+      "appid": "3142100",
+      "name": "FINAL FANTASY XVI - Sixteen Bells Orchestrion Roll",
+      "image": "",
+      "parent": "2515020",
+      "store_visible": false,
+      "metadata_file": "2515020/DLCs/3142100.json",
+      "metadata_status": "appinfo"
     },
     "3202690": {
       "appid": "3202690",
@@ -4202,6 +4264,14 @@
       "discovered": 17,
       "stored": 17,
       "full_appinfo": 17,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "2515020": {
+      "discovered": 6,
+      "stored": 6,
+      "full_appinfo": 6,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
