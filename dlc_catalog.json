@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798624271,
-  "total_games": 28,
-  "total_dlcs": 407,
+  "updated_at": 1798693034,
+  "total_games": 29,
+  "total_dlcs": 424,
   "games": {
     "1004640": [
       "3589750",
@@ -465,6 +465,25 @@
       "849191",
       "849192",
       "849193"
+    ],
+    "782330": [
+      "1098290",
+      "1098291",
+      "1098292",
+      "1098293",
+      "1098300",
+      "1098301",
+      "1460020",
+      "1460021",
+      "1626000",
+      "1626001",
+      "1626002",
+      "1626003",
+      "1749100",
+      "1749101",
+      "1749102",
+      "1749103",
+      "4764470"
     ]
   },
   "dlcs": {
@@ -2365,6 +2384,60 @@
       "metadata_file": "517630/DLCs/1087132.json",
       "metadata_status": "parent_appinfo"
     },
+    "1098290": {
+      "appid": "1098290",
+      "name": "DOOM Eternal (Campaign)",
+      "image": "",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1098290.json",
+      "metadata_status": "appinfo"
+    },
+    "1098291": {
+      "appid": "1098291",
+      "name": "DOOM Eternal Year One Pass",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1098291/0d829820378e1b3319cec0af334279927ab3fa6b/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1098291.json",
+      "metadata_status": "appinfo"
+    },
+    "1098292": {
+      "appid": "1098292",
+      "name": "Doom Eternal - The Ancient Gods - Part One Cosmic DLC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1098292/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1098292.json",
+      "metadata_status": "appinfo"
+    },
+    "1098293": {
+      "appid": "1098293",
+      "name": "DOOM Eternal: The Ancient Gods - Part Two",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1098293/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1098293.json",
+      "metadata_status": "appinfo"
+    },
+    "1098300": {
+      "appid": "1098300",
+      "name": "DOOM Eternal: Rip and Tear Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1098300/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1098300.json",
+      "metadata_status": "appinfo"
+    },
+    "1098301": {
+      "appid": "1098301",
+      "name": "DOOM Eternal - Deluxe Edition Content",
+      "image": "",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1098301.json",
+      "metadata_status": "appinfo"
+    },
     "1109290": {
       "appid": "1109290",
       "name": "Shadow of the Tomb Raider - Definitive Edition Content",
@@ -2911,6 +2984,24 @@
       "store_visible": false,
       "metadata_file": "239140/DLCs/1454750.json"
     },
+    "1460020": {
+      "appid": "1460020",
+      "name": "DOOM Eternal: Series One Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1460020/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1460020.json",
+      "metadata_status": "appinfo"
+    },
+    "1460021": {
+      "appid": "1460021",
+      "name": "DOOMicorn Master Collection Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1460021/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1460021.json",
+      "metadata_status": "appinfo"
+    },
     "1468290": {
       "appid": "1468290",
       "name": "Dying Light - Classified Operation Bundle",
@@ -2951,6 +3042,42 @@
       "store_visible": false,
       "metadata_file": "239140/DLCs/1599030.json"
     },
+    "1626000": {
+      "appid": "1626000",
+      "name": "DOOM Eternal: Series Two Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1626000/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1626000.json",
+      "metadata_status": "appinfo"
+    },
+    "1626001": {
+      "appid": "1626001",
+      "name": "DOOM Eternal: Series Three Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1626001/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1626001.json",
+      "metadata_status": "appinfo"
+    },
+    "1626002": {
+      "appid": "1626002",
+      "name": "Mullet Slayer Master Collection Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1626002/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1626002.json",
+      "metadata_status": "appinfo"
+    },
+    "1626003": {
+      "appid": "1626003",
+      "name": "DOOM Eternal: Cosplay Slayer Master Collection Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1626003/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1626003.json",
+      "metadata_status": "appinfo"
+    },
     "1647900": {
       "appid": "1647900",
       "name": "Dying Light - Savvy Gamer Bundle",
@@ -2966,6 +3093,42 @@
       "parent": "239140",
       "store_visible": false,
       "metadata_file": "239140/DLCs/1702060.json"
+    },
+    "1749100": {
+      "appid": "1749100",
+      "name": "DOOM Eternal: Series Four Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1749100/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1749100.json",
+      "metadata_status": "appinfo"
+    },
+    "1749101": {
+      "appid": "1749101",
+      "name": "DOOM Eternal: Series Five Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1749101/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1749101.json",
+      "metadata_status": "appinfo"
+    },
+    "1749102": {
+      "appid": "1749102",
+      "name": "DOOM Eternal: Series Six Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1749102/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1749102.json",
+      "metadata_status": "appinfo"
+    },
+    "1749103": {
+      "appid": "1749103",
+      "name": "DOOM Eternal: Series Seven Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1749103/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/1749103.json",
+      "metadata_status": "appinfo"
     },
     "1762700": {
       "appid": "1762700",
@@ -3771,6 +3934,15 @@
       "metadata_file": "2272360/DLCs/4759250.json",
       "metadata_status": "appinfo"
     },
+    "4764470": {
+      "appid": "4764470",
+      "name": "DOOM Eternal: Complete Cosmetic Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4764470/6aa027bf24b4995c57fc8c3676fff2ff1f6be948/header.jpg",
+      "parent": "782330",
+      "store_visible": false,
+      "metadata_file": "782330/DLCs/4764470.json",
+      "metadata_status": "appinfo"
+    },
     "4899500": {
       "appid": "4899500",
       "name": "NASCAR 26 - September Pack",
@@ -4022,6 +4194,14 @@
       "discovered": 2,
       "stored": 2,
       "full_appinfo": 2,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "782330": {
+      "discovered": 17,
+      "stored": 17,
+      "full_appinfo": 17,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []
